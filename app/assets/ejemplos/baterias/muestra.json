@@ -1,0 +1,349 @@
+{
+  "formato": 2,
+  "generales": {
+    "banco_id": {
+      "estado": "valor",
+      "valor": "BB-01 · Sala de control"
+    },
+    "tecnologia": {
+      "estado": "valor",
+      "valor": "Plomo-ácido VRLA"
+    },
+    "tension_nominal": {
+      "estado": "valor",
+      "valor": 125
+    },
+    "numero_celdas": {
+      "estado": "valor",
+      "valor": 60
+    },
+    "capacidad": {
+      "estado": "valor",
+      "valor": 200
+    }
+  },
+  "cierre": {
+    "conclusiones": {
+      "estado": "valor",
+      "valor": "Operativo con observaciones. Revisar mediciones fuera del criterio de ejemplo."
+    },
+    "recomendaciones": {
+      "estado": "valor",
+      "valor": "Programar revisión en la próxima parada."
+    },
+    "estado_final": {
+      "estado": "valor",
+      "valor": "Operativo con observaciones"
+    }
+  },
+  "actividades": {
+    "inspeccion_visual": [
+      {
+        "instanciaId": "d25cbfea-331a-5afc-905d-886712487688",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          },
+          "fugas_sulfatacion": {
+            "estado": "valor",
+            "valor": "Sin hallazgos"
+          },
+          "hinchamiento": {
+            "estado": "valor",
+            "valor": false
+          },
+          "ventilacion_sala_ok": {
+            "estado": "valor",
+            "valor": true
+          }
+        }
+      }
+    ],
+    "banco": [
+      {
+        "instanciaId": "1e1b4c28-c25d-51ab-bcee-95f7674a13dc",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "tension_flotacion": {
+            "estado": "valor",
+            "valor": 135
+          },
+          "corriente_flotacion": {
+            "estado": "valor",
+            "valor": 0.4
+          },
+          "temperatura_sala": {
+            "estado": "valor",
+            "valor": 23
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": ["banco-baterias"]
+          }
+        }
+      }
+    ],
+    "celdas": [
+      {
+        "instanciaId": "cf103f7b-41f6-5da6-a686-e5fd3229e366",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "celda": {
+            "estado": "valor",
+            "valor": "Celda 1"
+          },
+          "tension_celda": {
+            "estado": "valor",
+            "valor": 2.25
+          },
+          "resistencia_interna": {
+            "estado": "valor",
+            "valor": 0.82
+          },
+          "temperatura_borne": {
+            "estado": "valor",
+            "valor": 24
+          },
+          "densidad": {
+            "estado": "no_aplica"
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": [
+              "banco-baterias",
+              "paneles-solares",
+              "gabinete-tablero",
+              "placa-caracteristicas"
+            ]
+          }
+        }
+      },
+      {
+        "instanciaId": "5a6630e0-b314-52e6-8e95-b23fe7976142",
+        "orden": 1,
+        "estado": "realizada",
+        "campos": {
+          "celda": {
+            "estado": "valor",
+            "valor": "Celda 2"
+          },
+          "tension_celda": {
+            "estado": "valor",
+            "valor": 2.24
+          },
+          "resistencia_interna": {
+            "estado": "valor",
+            "valor": 0.85
+          },
+          "temperatura_borne": {
+            "estado": "valor",
+            "valor": 24
+          },
+          "densidad": {
+            "estado": "no_aplica"
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": [
+              "banco-baterias",
+              "paneles-solares",
+              "gabinete-tablero",
+              "placa-caracteristicas",
+              "lectura-termografica",
+              "bornes-potencia"
+            ]
+          }
+        }
+      },
+      {
+        "instanciaId": "cf103f7b-41f6-5da6-a686-e5fd32290002",
+        "orden": 2,
+        "estado": "realizada",
+        "campos": {
+          "celda": {
+            "estado": "valor",
+            "valor": "Celda 3"
+          },
+          "tension_celda": {
+            "estado": "valor",
+            "valor": 2.26
+          },
+          "resistencia_interna": {
+            "estado": "valor",
+            "valor": 0.8
+          },
+          "temperatura_borne": {
+            "estado": "valor",
+            "valor": 24
+          },
+          "densidad": {
+            "estado": "no_aplica"
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      },
+      {
+        "instanciaId": "cf103f7b-41f6-5da6-a686-e5fd32290003",
+        "orden": 3,
+        "estado": "realizada",
+        "campos": {
+          "celda": {
+            "estado": "valor",
+            "valor": "Celda 4"
+          },
+          "tension_celda": {
+            "estado": "valor",
+            "valor": 2.18
+          },
+          "resistencia_interna": {
+            "estado": "valor",
+            "valor": 1.32
+          },
+          "temperatura_borne": {
+            "estado": "valor",
+            "valor": 26
+          },
+          "densidad": {
+            "estado": "no_aplica"
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      },
+      {
+        "instanciaId": "cf103f7b-41f6-5da6-a686-e5fd32290004",
+        "orden": 4,
+        "estado": "realizada",
+        "campos": {
+          "celda": {
+            "estado": "valor",
+            "valor": "Celda 5"
+          },
+          "tension_celda": {
+            "estado": "valor",
+            "valor": 2.25
+          },
+          "resistencia_interna": {
+            "estado": "valor",
+            "valor": 0.83
+          },
+          "temperatura_borne": {
+            "estado": "valor",
+            "valor": 24
+          },
+          "densidad": {
+            "estado": "no_aplica"
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      },
+      {
+        "instanciaId": "cf103f7b-41f6-5da6-a686-e5fd32290005",
+        "orden": 5,
+        "estado": "realizada",
+        "campos": {
+          "celda": {
+            "estado": "valor",
+            "valor": "Celda 6"
+          },
+          "tension_celda": {
+            "estado": "valor",
+            "valor": 2.25
+          },
+          "resistencia_interna": {
+            "estado": "valor",
+            "valor": 0.81
+          },
+          "temperatura_borne": {
+            "estado": "valor",
+            "valor": 24
+          },
+          "densidad": {
+            "estado": "no_aplica"
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      }
+    ],
+    "conexiones": [
+      {
+        "instanciaId": "81c2a216-f053-5fa8-8491-adb1a5a3df3b",
+        "orden": 0,
+        "estado": "no_realizada",
+        "campos": {
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Banco sin respaldo durante la intervención; el reapriete requiere ventana de mantenimiento"
+          }
+        },
+        "motivo": "Banco sin respaldo durante la intervención; el reapriete requiere ventana de mantenimiento"
+      }
+    ],
+    "cargador": [
+      {
+        "instanciaId": "f2dc0fff-3a13-5b30-b712-9d2916f8b38c",
+        "orden": 0,
+        "estado": "no_aplica",
+        "campos": {
+          "fotos": {
+            "estado": "valor",
+            "valor": ["banco-baterias"]
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Cargador fuera del alcance de esta OT (lo mantiene el contratista)"
+          }
+        },
+        "motivo": "Cargador fuera del alcance de esta OT (lo mantiene el contratista)"
+      }
+    ]
+  }
+}

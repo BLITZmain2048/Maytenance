@@ -1,0 +1,1645 @@
+{
+  "formato": 2,
+  "paginas": [
+    {
+      "numero": 1,
+      "ancho": 595,
+      "alto": 842,
+      "rotacion": 0,
+      "cropX": 0,
+      "cropY": 0
+    },
+    {
+      "numero": 2,
+      "ancho": 595,
+      "alto": 842,
+      "rotacion": 0,
+      "cropX": 0,
+      "cropY": 0
+    },
+    {
+      "numero": 3,
+      "ancho": 595,
+      "alto": 842,
+      "rotacion": 0,
+      "cropX": 0,
+      "cropY": 0
+    },
+    {
+      "numero": 4,
+      "ancho": 595,
+      "alto": 842,
+      "rotacion": 0,
+      "cropX": 0,
+      "cropY": 0
+    },
+    {
+      "numero": 5,
+      "ancho": 595,
+      "alto": 842,
+      "rotacion": 0,
+      "cropX": 0,
+      "cropY": 0
+    },
+    {
+      "numero": 6,
+      "ancho": 595,
+      "alto": 842,
+      "rotacion": 0,
+      "cropX": 0,
+      "cropY": 0
+    },
+    {
+      "numero": 7,
+      "ancho": 595,
+      "alto": 842,
+      "rotacion": 0,
+      "cropX": 0,
+      "cropY": 0
+    },
+    {
+      "numero": 8,
+      "ancho": 595,
+      "alto": 842,
+      "rotacion": 0,
+      "cropX": 0,
+      "cropY": 0
+    },
+    {
+      "numero": 9,
+      "ancho": 595,
+      "alto": 842,
+      "rotacion": 0,
+      "cropX": 0,
+      "cropY": 0
+    },
+    {
+      "numero": 10,
+      "ancho": 595,
+      "alto": 842,
+      "rotacion": 0,
+      "cropX": 0,
+      "cropY": 0
+    },
+    {
+      "numero": 11,
+      "ancho": 595,
+      "alto": 842,
+      "rotacion": 0,
+      "cropX": 0,
+      "cropY": 0
+    }
+  ],
+  "secciones": [
+    {
+      "pagina": 1,
+      "tipo": "portada"
+    },
+    {
+      "pagina": 2,
+      "tipo": "fija"
+    },
+    {
+      "pagina": 3,
+      "tipo": "actividad",
+      "actividadId": "inspeccion_visual"
+    },
+    {
+      "pagina": 4,
+      "tipo": "actividad",
+      "actividadId": "limpieza"
+    },
+    {
+      "pagina": 5,
+      "tipo": "actividad",
+      "actividadId": "temperaturas"
+    },
+    {
+      "pagina": 6,
+      "tipo": "actividad",
+      "actividadId": "vibraciones"
+    },
+    {
+      "pagina": 7,
+      "tipo": "actividad",
+      "actividadId": "aislamiento"
+    },
+    {
+      "pagina": 8,
+      "tipo": "actividad",
+      "actividadId": "corrientes"
+    },
+    {
+      "pagina": 9,
+      "tipo": "actividad",
+      "actividadId": "lubricacion"
+    },
+    {
+      "pagina": 10,
+      "tipo": "actividad",
+      "actividadId": "alineamiento"
+    },
+    {
+      "pagina": 11,
+      "tipo": "fija"
+    }
+  ],
+  "zonas": [
+    {
+      "id": "zona_0",
+      "pagina": 1,
+      "x": 40,
+      "y": 65,
+      "ancho": 160,
+      "alto": 70,
+      "tipo": "logo",
+      "campoId": "",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_1",
+      "pagina": 1,
+      "x": 235,
+      "y": 80,
+      "ancho": 315,
+      "alto": 50,
+      "tipo": "texto",
+      "campoId": "sistema:empresa_nombre",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_2",
+      "pagina": 1,
+      "x": 40,
+      "y": 210,
+      "ancho": 510,
+      "alto": 26,
+      "tipo": "texto",
+      "campoId": "sistema:empresa_nombre",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": "Empresa: "
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_3",
+      "pagina": 1,
+      "x": 40,
+      "y": 241,
+      "ancho": 510,
+      "alto": 26,
+      "tipo": "texto",
+      "campoId": "sistema:cliente",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": "Cliente: "
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_4",
+      "pagina": 1,
+      "x": 40,
+      "y": 272,
+      "ancho": 510,
+      "alto": 26,
+      "tipo": "texto",
+      "campoId": "sistema:planta",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": "Planta: "
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_5",
+      "pagina": 1,
+      "x": 40,
+      "y": 303,
+      "ancho": 510,
+      "alto": 26,
+      "tipo": "texto",
+      "campoId": "sistema:equipos",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": "Equipos: "
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_6",
+      "pagina": 1,
+      "x": 40,
+      "y": 334,
+      "ancho": 510,
+      "alto": 26,
+      "tipo": "texto",
+      "campoId": "sistema:ot_codigo",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": "OT: "
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_7",
+      "pagina": 1,
+      "x": 40,
+      "y": 365,
+      "ancho": 510,
+      "alto": 26,
+      "tipo": "texto",
+      "campoId": "sistema:fecha_entrega",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": "Fecha de entrega: "
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_8",
+      "pagina": 1,
+      "x": 40,
+      "y": 396,
+      "ancho": 510,
+      "alto": 26,
+      "tipo": "texto",
+      "campoId": "sistema:fecha_generacion",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": "Fecha del informe: "
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_9",
+      "pagina": 1,
+      "x": 40,
+      "y": 427,
+      "ancho": 510,
+      "alto": 26,
+      "tipo": "texto",
+      "campoId": "sistema:tecnico_nombre",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": "Técnico: "
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_10",
+      "pagina": 1,
+      "x": 40,
+      "y": 458,
+      "ancho": 510,
+      "alto": 26,
+      "tipo": "texto",
+      "campoId": "sistema:responsable_revision",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": "Responsable: "
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_11",
+      "pagina": 1,
+      "x": 40,
+      "y": 505,
+      "ancho": 510,
+      "alto": 26,
+      "tipo": "texto",
+      "campoId": "sistema:informe_version",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": "Versión "
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_12",
+      "pagina": 1,
+      "x": 40,
+      "y": 585,
+      "ancho": 510,
+      "alto": 180,
+      "tipo": "tabla_revisiones",
+      "campoId": "",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_13",
+      "pagina": 2,
+      "x": 40,
+      "y": 90,
+      "ancho": 510,
+      "alto": 460,
+      "tipo": "indice_actividades",
+      "campoId": "",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_14",
+      "pagina": 2,
+      "x": 230,
+      "y": 575,
+      "ancho": 320,
+      "alto": 28,
+      "tipo": "texto",
+      "campoId": "generales.motor_tag",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_15",
+      "pagina": 2,
+      "x": 230,
+      "y": 619,
+      "ancho": 320,
+      "alto": 28,
+      "tipo": "texto",
+      "campoId": "generales.potencia",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_16",
+      "pagina": 2,
+      "x": 230,
+      "y": 663,
+      "ancho": 320,
+      "alto": 28,
+      "tipo": "texto",
+      "campoId": "generales.tension",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_17",
+      "pagina": 2,
+      "x": 230,
+      "y": 707,
+      "ancho": 320,
+      "alto": 28,
+      "tipo": "texto",
+      "campoId": "generales.velocidad",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_18",
+      "pagina": 3,
+      "x": 40,
+      "y": 115,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "estado_actividad",
+      "campoId": "",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_19",
+      "pagina": 3,
+      "x": 240,
+      "y": 180,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "inspeccion_visual.estado_general",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_20",
+      "pagina": 3,
+      "x": 240,
+      "y": 224,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "inspeccion_visual.ventilacion_ok",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_21",
+      "pagina": 3,
+      "x": 40,
+      "y": 286,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "texto",
+      "campoId": "inspeccion_visual.observaciones",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_22",
+      "pagina": 3,
+      "x": 40,
+      "y": 370,
+      "ancho": 510,
+      "alto": 250,
+      "tipo": "grilla_fotos",
+      "campoId": "inspeccion_visual.fotos",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_23",
+      "pagina": 4,
+      "x": 40,
+      "y": 115,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "estado_actividad",
+      "campoId": "",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_24",
+      "pagina": 4,
+      "x": 240,
+      "y": 180,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "limpieza.limpieza_realizada",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_25",
+      "pagina": 4,
+      "x": 40,
+      "y": 242,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "texto",
+      "campoId": "limpieza.observaciones",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_26",
+      "pagina": 4,
+      "x": 40,
+      "y": 326,
+      "ancho": 510,
+      "alto": 250,
+      "tipo": "grilla_fotos",
+      "campoId": "limpieza.fotos",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_27",
+      "pagina": 5,
+      "x": 40,
+      "y": 115,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "estado_actividad",
+      "campoId": "",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_28",
+      "pagina": 5,
+      "x": 240,
+      "y": 180,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "temperaturas.temp_carcasa",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_29",
+      "pagina": 5,
+      "x": 240,
+      "y": 224,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "temperaturas.temp_rodamiento_la",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_30",
+      "pagina": 5,
+      "x": 240,
+      "y": 268,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "temperaturas.temp_rodamiento_loa",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_31",
+      "pagina": 5,
+      "x": 40,
+      "y": 330,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "texto",
+      "campoId": "temperaturas.observaciones",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_32",
+      "pagina": 5,
+      "x": 40,
+      "y": 414,
+      "ancho": 510,
+      "alto": 250,
+      "tipo": "grilla_fotos",
+      "campoId": "temperaturas.fotos",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_33",
+      "pagina": 6,
+      "x": 40,
+      "y": 77,
+      "ancho": 510,
+      "alto": 30,
+      "tipo": "titulo_actividad",
+      "campoId": "",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_34",
+      "pagina": 6,
+      "x": 40,
+      "y": 115,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "estado_actividad",
+      "campoId": "",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_35",
+      "pagina": 6,
+      "x": 240,
+      "y": 180,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "vibraciones.punto",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_36",
+      "pagina": 6,
+      "x": 240,
+      "y": 224,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "vibraciones.velocidad_vibracion",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_37",
+      "pagina": 6,
+      "x": 465,
+      "y": 224,
+      "ancho": 85,
+      "alto": 25,
+      "tipo": "evaluacion",
+      "campoId": "vibraciones.velocidad_vibracion",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_38",
+      "pagina": 6,
+      "x": 240,
+      "y": 251,
+      "ancho": 210,
+      "alto": 18,
+      "tipo": "texto",
+      "campoId": "vibraciones.velocidad_vibracion",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 8,
+        "alineacion": "izquierda",
+        "prefijo": "Criterio de ejemplo: ",
+        "origen": "criterio"
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_39",
+      "pagina": 6,
+      "x": 40,
+      "y": 286,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "texto",
+      "campoId": "vibraciones.observaciones",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_40",
+      "pagina": 6,
+      "x": 40,
+      "y": 370,
+      "ancho": 510,
+      "alto": 250,
+      "tipo": "grilla_fotos",
+      "campoId": "vibraciones.fotos",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_41",
+      "pagina": 7,
+      "x": 40,
+      "y": 115,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "estado_actividad",
+      "campoId": "",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_42",
+      "pagina": 7,
+      "x": 240,
+      "y": 180,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "aislamiento.tension_prueba",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_43",
+      "pagina": 7,
+      "x": 240,
+      "y": 224,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "aislamiento.resistencia_aislamiento",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_44",
+      "pagina": 7,
+      "x": 240,
+      "y": 268,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "aislamiento.indice_polarizacion",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_45",
+      "pagina": 7,
+      "x": 40,
+      "y": 330,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "texto",
+      "campoId": "aislamiento.observaciones",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_46",
+      "pagina": 7,
+      "x": 40,
+      "y": 414,
+      "ancho": 510,
+      "alto": 250,
+      "tipo": "grilla_fotos",
+      "campoId": "aislamiento.fotos",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_47",
+      "pagina": 8,
+      "x": 40,
+      "y": 115,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "estado_actividad",
+      "campoId": "",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_48",
+      "pagina": 8,
+      "x": 240,
+      "y": 180,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "corrientes.corriente_r",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_49",
+      "pagina": 8,
+      "x": 240,
+      "y": 224,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "corrientes.corriente_s",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_50",
+      "pagina": 8,
+      "x": 240,
+      "y": 268,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "corrientes.corriente_t",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_51",
+      "pagina": 8,
+      "x": 40,
+      "y": 330,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "texto",
+      "campoId": "corrientes.observaciones",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_52",
+      "pagina": 8,
+      "x": 40,
+      "y": 414,
+      "ancho": 510,
+      "alto": 250,
+      "tipo": "grilla_fotos",
+      "campoId": "corrientes.fotos",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_53",
+      "pagina": 9,
+      "x": 40,
+      "y": 115,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "estado_actividad",
+      "campoId": "",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_54",
+      "pagina": 9,
+      "x": 240,
+      "y": 180,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "lubricacion.lubricado",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_55",
+      "pagina": 9,
+      "x": 240,
+      "y": 224,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "lubricacion.cantidad_grasa",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_56",
+      "pagina": 9,
+      "x": 40,
+      "y": 286,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "texto",
+      "campoId": "lubricacion.observaciones",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_57",
+      "pagina": 9,
+      "x": 40,
+      "y": 370,
+      "ancho": 510,
+      "alto": 250,
+      "tipo": "grilla_fotos",
+      "campoId": "lubricacion.fotos",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_58",
+      "pagina": 10,
+      "x": 40,
+      "y": 115,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "estado_actividad",
+      "campoId": "",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_59",
+      "pagina": 10,
+      "x": 240,
+      "y": 180,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "alineamiento.desalineamiento_radial",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_60",
+      "pagina": 10,
+      "x": 240,
+      "y": 224,
+      "ancho": 210,
+      "alto": 25,
+      "tipo": "texto",
+      "campoId": "alineamiento.desalineamiento_angular",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_61",
+      "pagina": 10,
+      "x": 40,
+      "y": 286,
+      "ancho": 510,
+      "alto": 48,
+      "tipo": "texto",
+      "campoId": "alineamiento.observaciones",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_62",
+      "pagina": 10,
+      "x": 40,
+      "y": 370,
+      "ancho": 510,
+      "alto": 250,
+      "tipo": "grilla_fotos",
+      "campoId": "alineamiento.fotos",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_63",
+      "pagina": 11,
+      "x": 40,
+      "y": 125,
+      "ancho": 510,
+      "alto": 130,
+      "tipo": "texto",
+      "campoId": "cierre.conclusiones",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_64",
+      "pagina": 11,
+      "x": 40,
+      "y": 320,
+      "ancho": 510,
+      "alto": 130,
+      "tipo": "texto",
+      "campoId": "cierre.recomendaciones",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "zona_65",
+      "pagina": 11,
+      "x": 40,
+      "y": 515,
+      "ancho": 510,
+      "alto": 130,
+      "tipo": "texto",
+      "campoId": "cierre.estado_final",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda",
+        "prefijo": ""
+      },
+      "imagen": {
+        "ajuste": "encajar"
+      }
+    },
+    {
+      "id": "empresa_1",
+      "pagina": 1,
+      "x": 36,
+      "y": 12,
+      "ancho": 520,
+      "alto": 18,
+      "campoId": "sistema:empresa_nombre",
+      "tipo": "texto",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda"
+      }
+    },
+    {
+      "id": "empresa_2",
+      "pagina": 2,
+      "x": 36,
+      "y": 12,
+      "ancho": 520,
+      "alto": 18,
+      "campoId": "sistema:empresa_nombre",
+      "tipo": "texto",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda"
+      }
+    },
+    {
+      "id": "empresa_3",
+      "pagina": 3,
+      "x": 36,
+      "y": 12,
+      "ancho": 520,
+      "alto": 18,
+      "campoId": "sistema:empresa_nombre",
+      "tipo": "texto",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda"
+      }
+    },
+    {
+      "id": "empresa_4",
+      "pagina": 4,
+      "x": 36,
+      "y": 12,
+      "ancho": 520,
+      "alto": 18,
+      "campoId": "sistema:empresa_nombre",
+      "tipo": "texto",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda"
+      }
+    },
+    {
+      "id": "empresa_5",
+      "pagina": 5,
+      "x": 36,
+      "y": 12,
+      "ancho": 520,
+      "alto": 18,
+      "campoId": "sistema:empresa_nombre",
+      "tipo": "texto",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda"
+      }
+    },
+    {
+      "id": "empresa_6",
+      "pagina": 6,
+      "x": 36,
+      "y": 12,
+      "ancho": 520,
+      "alto": 18,
+      "campoId": "sistema:empresa_nombre",
+      "tipo": "texto",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda"
+      }
+    },
+    {
+      "id": "empresa_7",
+      "pagina": 7,
+      "x": 36,
+      "y": 12,
+      "ancho": 520,
+      "alto": 18,
+      "campoId": "sistema:empresa_nombre",
+      "tipo": "texto",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda"
+      }
+    },
+    {
+      "id": "empresa_8",
+      "pagina": 8,
+      "x": 36,
+      "y": 12,
+      "ancho": 520,
+      "alto": 18,
+      "campoId": "sistema:empresa_nombre",
+      "tipo": "texto",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda"
+      }
+    },
+    {
+      "id": "empresa_9",
+      "pagina": 9,
+      "x": 36,
+      "y": 12,
+      "ancho": 520,
+      "alto": 18,
+      "campoId": "sistema:empresa_nombre",
+      "tipo": "texto",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda"
+      }
+    },
+    {
+      "id": "empresa_10",
+      "pagina": 10,
+      "x": 36,
+      "y": 12,
+      "ancho": 520,
+      "alto": 18,
+      "campoId": "sistema:empresa_nombre",
+      "tipo": "texto",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda"
+      }
+    },
+    {
+      "id": "empresa_11",
+      "pagina": 11,
+      "x": 36,
+      "y": 12,
+      "ancho": 520,
+      "alto": 18,
+      "campoId": "sistema:empresa_nombre",
+      "tipo": "texto",
+      "desborde": "anexo",
+      "texto": {
+        "tamano": 10,
+        "tamanoMin": 8,
+        "alineacion": "izquierda"
+      }
+    }
+  ]
+}

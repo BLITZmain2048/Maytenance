@@ -1,0 +1,72 @@
+\documentclass[10pt]{article}
+\usepackage{bitacora}
+\input{estilo-informe.tex}
+\begin{document}\begin{titlepage}\thispagestyle{fancy}
+\begin{minipage}{.35\linewidth}\logo{28mm}\end{minipage}\hfill
+\begin{minipage}{.6\linewidth}\raggedleft\Large\orden{empresa_nombre}\end{minipage}
+\vspace{14mm}\begin{center}\Huge\bfseries Informe de mantenimiento\\[5mm]\Large Tableros eléctricos\end{center}\vspace{10mm}
+\begin{tabularx}{\linewidth}{|p{.27\linewidth}|X|}\hline
+Cliente & \orden{cliente} \\ \hline
+Planta & \orden{planta} \\ \hline
+Equipos & \orden{equipos} \\ \hline
+OT & \orden{ot_codigo} \\ \hline
+Fecha de entrega & \orden{fecha_entrega} \\ \hline
+Fecha del informe & \orden{fecha_generacion} \\ \hline
+Técnico & \orden{tecnico_nombre} \\ \hline
+Responsable & \orden{responsable_revision} \\ \hline
+\end{tabularx}\par\bigskip\estadoinforme\vfill\subsection*{Control de revisiones}\tablarevisiones\end{titlepage}\setcounter{page}{2}
+\section*{Índice de actividades}\indiceactividades\clearpage
+\section*{Datos generales}
+Tablero id: \campo{generales.tablero_id}\par
+Tensión nominal: \campo{generales.tension_nominal}\par
+Corriente nominal: \campo{generales.corriente_nominal}\par
+\paracadaactividad{inspeccion_visual}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Envolvente & \ac{envolvente} & — & — & — \\
+Rotulación correcta & \ac{rotulacion_ok} & — & — & — \\
+Señalética correcta & \ac{senaletica_ok} & — & — & — \\
+Cerraduras correctas & \ac{cerraduras_ok} & — & — & — \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\paracadaactividad{limpieza}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Limpieza realizada & \ac{limpieza_realizada} & — & — & — \\
+Método de limpieza & \ac{metodo_limpieza} & — & — & — \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\paracadaactividad{reapriete}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Torque aplicado & \acsinunidad{torque_aplicado} & \acunidad{torque_aplicado} & \accriterio{torque_aplicado} & \acevaluacion{torque_aplicado} \\
+Puntos reapretados & \acsinunidad{puntos_reapretados} & \acunidad{puntos_reapretados} & \accriterio{puntos_reapretados} & \acevaluacion{puntos_reapretados} \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\subsection*{Resumen: Termografía}\filasactividad{termografia}{\acnumero & \actitulo & \acestado \\}
+\begin{tabularx}{\linewidth}{lXl}N.º & Instancia & Estado \\ \filasactividadresultado\end{tabularx}
+\paracadaactividad{termografia}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Circuito & \ac{circuito} & — & — & — \\
+Temperatura máxima & \acsinunidad{temperatura_max} & \acunidad{temperatura_max} & \accriterio{temperatura_max} & \acevaluacion{temperatura_max} \\
+Diferencia de temperatura & \acsinunidad{delta_t} & \acunidad{delta_t} & \accriterio{delta_t} & \acevaluacion{delta_t} \\
+Carga & \acsinunidad{carga_porcentaje} & \acunidad{carga_porcentaje} & \accriterio{carga_porcentaje} & \acevaluacion{carga_porcentaje} \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\subsection*{Resumen: Protecciones}\filasactividad{protecciones}{\acnumero & \actitulo & \acestado \\}
+\begin{tabularx}{\linewidth}{lXl}N.º & Instancia & Estado \\ \filasactividadresultado\end{tabularx}
+\paracadaactividad{protecciones}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Interruptor & \ac{interruptor} & — & — & — \\
+Corriente ajuste & \acsinunidad{corriente_ajuste} & \acunidad{corriente_ajuste} & \accriterio{corriente_ajuste} & \acevaluacion{corriente_ajuste} \\
+Operación & \ac{operacion} & — & — & — \\
+Prueba diferencial & \ac{prueba_diferencial} & — & — & — \\
+Tiempo disparo & \acsinunidad{tiempo_disparo} & \acunidad{tiempo_disparo} & \accriterio{tiempo_disparo} & \acevaluacion{tiempo_disparo} \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\paracadaactividad{aislamiento}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Tensión de prueba & \acsinunidad{tension_prueba} & \acunidad{tension_prueba} & \accriterio{tension_prueba} & \acevaluacion{tension_prueba} \\
+Resistencia de aislamiento & \acsinunidad{resistencia_aislamiento} & \acunidad{resistencia_aislamiento} & \accriterio{resistencia_aislamiento} & \acevaluacion{resistencia_aislamiento} \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\paracadaactividad{puesta_tierra}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Continuidad a tierra & \acsinunidad{continuidad_tierra} & \acunidad{continuidad_tierra} & \accriterio{continuidad_tierra} & \acevaluacion{continuidad_tierra} \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\needspace{40mm}\section*{Cierre}
+Conclusiones: \campo{cierre.conclusiones}\par
+Recomendaciones: \campo{cierre.recomendaciones}\par
+Estado final del equipo: \campo{cierre.estado_final}\par
+\needspace{70mm}\section*{Anexo fotográfico}\anexofotos\end{document}

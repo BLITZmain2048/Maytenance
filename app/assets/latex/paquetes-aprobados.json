@@ -1,0 +1,16 @@
+{
+  "clases": ["article"],
+  "paquetes": [
+    "array",
+    "bitacora",
+    "booktabs",
+    "fancyhdr",
+    "fontspec",
+    "geometry",
+    "graphicx",
+    "lastpage",
+    "needspace",
+    "tabularx",
+    "xcolor"
+  ]
+}

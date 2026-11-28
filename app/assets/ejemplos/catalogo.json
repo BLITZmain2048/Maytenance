@@ -1,0 +1,44 @@
+[
+  {
+    "id": "generica",
+    "nombre": "Genérica multiactividad",
+    "descripcion": "Seguridad, inspección, tareas y prueba final.",
+    "actividades": 4,
+    "modalidades": ["pdf", "latex"]
+  },
+  {
+    "id": "tableros",
+    "nombre": "Tableros eléctricos",
+    "descripcion": "Inspección y ensayos por circuito e interruptor.",
+    "actividades": 7,
+    "modalidades": ["pdf", "latex"]
+  },
+  {
+    "id": "transformadores",
+    "nombre": "Transformadores",
+    "descripcion": "Aislamiento, relación y devanados.",
+    "actividades": 6,
+    "modalidades": ["pdf", "latex"]
+  },
+  {
+    "id": "motores",
+    "nombre": "Motores",
+    "descripcion": "Inspección y mediciones de motores.",
+    "actividades": 8,
+    "modalidades": ["pdf", "latex"]
+  },
+  {
+    "id": "baterias",
+    "nombre": "Bancos de baterías",
+    "descripcion": "Inspección y mediciones de bancos de baterías.",
+    "actividades": 5,
+    "modalidades": ["pdf", "latex"]
+  },
+  {
+    "id": "paneles_solares",
+    "nombre": "Paneles solares",
+    "descripcion": "Inspección y mediciones de paneles solares.",
+    "actividades": 6,
+    "modalidades": ["pdf", "latex"]
+  }
+]

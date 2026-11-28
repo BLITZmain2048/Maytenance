@@ -1,0 +1,393 @@
+{
+  "formato": 2,
+  "generales": [
+    {
+      "id": "transformador_id",
+      "etiqueta": "Transformador id",
+      "tipo": "texto",
+      "obligatorio": false,
+      "uso": "informe"
+    },
+    {
+      "id": "potencia",
+      "etiqueta": "Potencia",
+      "tipo": "numero",
+      "obligatorio": false,
+      "uso": "informe",
+      "unidad": "kVA"
+    },
+    {
+      "id": "relacion_nominal",
+      "etiqueta": "Relación nominal",
+      "tipo": "texto",
+      "obligatorio": false,
+      "uso": "informe"
+    },
+    {
+      "id": "tipo",
+      "etiqueta": "Tipo",
+      "tipo": "seleccion",
+      "obligatorio": false,
+      "uso": "informe",
+      "opciones": ["En aceite", "Seco"]
+    }
+  ],
+  "actividades": [
+    {
+      "id": "inspeccion_visual",
+      "titulo": "Inspección visual",
+      "tipo": "fija",
+      "permiteNoAplica": true,
+      "campos": [
+        {
+          "id": "fugas",
+          "etiqueta": "Fugas",
+          "tipo": "seleccion",
+          "obligatorio": false,
+          "uso": "informe",
+          "opciones": ["Sin fugas", "Leve", "Severa"],
+          "permiteNoAplica": true
+        },
+        {
+          "id": "estado_pintura",
+          "etiqueta": "Estado pintura",
+          "tipo": "seleccion",
+          "obligatorio": false,
+          "uso": "informe",
+          "opciones": ["Bueno", "Regular", "Malo"]
+        },
+        {
+          "id": "silicagel",
+          "etiqueta": "Silicagel",
+          "tipo": "seleccion",
+          "obligatorio": false,
+          "uso": "informe",
+          "opciones": ["Normal", "Saturado"],
+          "permiteNoAplica": true
+        },
+        {
+          "id": "observaciones",
+          "etiqueta": "Observaciones",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "uso": "informe"
+        },
+        {
+          "id": "fotos",
+          "etiqueta": "Fotografías",
+          "tipo": "foto",
+          "obligatorio": false,
+          "uso": "informe",
+          "fotos": {
+            "min": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "aceite",
+      "titulo": "Aceite",
+      "tipo": "fija",
+      "permiteNoAplica": true,
+      "campos": [
+        {
+          "id": "nivel_aceite",
+          "etiqueta": "Nivel aceite",
+          "tipo": "seleccion",
+          "obligatorio": false,
+          "uso": "informe",
+          "opciones": ["Normal", "Bajo", "Alto"]
+        },
+        {
+          "id": "temperatura_aceite",
+          "etiqueta": "Temperatura aceite",
+          "tipo": "numero",
+          "obligatorio": false,
+          "uso": "informe",
+          "unidad": "°C"
+        },
+        {
+          "id": "temperatura_devanado",
+          "etiqueta": "Temperatura devanado",
+          "tipo": "numero",
+          "obligatorio": false,
+          "uso": "informe",
+          "unidad": "°C"
+        },
+        {
+          "id": "muestra_tomada",
+          "etiqueta": "Muestra tomada",
+          "tipo": "casilla",
+          "obligatorio": false,
+          "uso": "informe"
+        },
+        {
+          "id": "numero_muestra",
+          "etiqueta": "Numero muestra",
+          "tipo": "texto",
+          "obligatorio": false,
+          "uso": "informe"
+        },
+        {
+          "id": "observaciones",
+          "etiqueta": "Observaciones",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "uso": "informe"
+        },
+        {
+          "id": "fotos",
+          "etiqueta": "Fotografías",
+          "tipo": "foto",
+          "obligatorio": false,
+          "uso": "informe",
+          "fotos": {
+            "min": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "aislamiento",
+      "titulo": "Aislamiento",
+      "tipo": "repetible",
+      "permiteNoAplica": true,
+      "campos": [
+        {
+          "id": "configuracion",
+          "etiqueta": "Configuración",
+          "tipo": "seleccion",
+          "obligatorio": false,
+          "uso": "informe",
+          "opciones": ["AT–BT", "AT–Tierra", "BT–Tierra"]
+        },
+        {
+          "id": "tension_prueba",
+          "etiqueta": "Tensión de prueba",
+          "tipo": "numero",
+          "obligatorio": false,
+          "uso": "informe",
+          "unidad": "V"
+        },
+        {
+          "id": "r_1min",
+          "etiqueta": "Resistencia a 1 min",
+          "tipo": "numero",
+          "obligatorio": false,
+          "uso": "informe",
+          "unidad": "MΩ"
+        },
+        {
+          "id": "r_10min",
+          "etiqueta": "Resistencia a 10 min",
+          "tipo": "numero",
+          "obligatorio": false,
+          "uso": "informe",
+          "unidad": "MΩ"
+        },
+        {
+          "id": "indice_polarizacion",
+          "etiqueta": "Índice de polarización",
+          "tipo": "numero",
+          "obligatorio": false,
+          "uso": "informe",
+          "ayuda": "Criterio de ejemplo configurable; no representa un límite normativo ni de fabricante.",
+          "min": 2.0,
+          "minTexto": "2.0"
+        },
+        {
+          "id": "observaciones",
+          "etiqueta": "Observaciones",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "uso": "informe"
+        },
+        {
+          "id": "fotos",
+          "etiqueta": "Fotografías",
+          "tipo": "foto",
+          "obligatorio": false,
+          "uso": "informe",
+          "fotos": {
+            "min": 0
+          }
+        }
+      ],
+      "repeticion": {
+        "min": 1,
+        "rotulo": "Prueba {n}"
+      },
+      "rotuloCampoId": "configuracion"
+    },
+    {
+      "id": "relacion_transformacion",
+      "titulo": "Relación de transformación",
+      "tipo": "repetible",
+      "permiteNoAplica": true,
+      "campos": [
+        {
+          "id": "tap",
+          "etiqueta": "Tap",
+          "tipo": "texto",
+          "obligatorio": false,
+          "uso": "informe"
+        },
+        {
+          "id": "relacion_medida",
+          "etiqueta": "Relacion medida",
+          "tipo": "numero",
+          "obligatorio": false,
+          "uso": "informe"
+        },
+        {
+          "id": "desviacion",
+          "etiqueta": "Desviación",
+          "tipo": "numero",
+          "obligatorio": false,
+          "uso": "informe",
+          "unidad": "%",
+          "ayuda": "Criterio de ejemplo configurable; no representa un límite normativo ni de fabricante.",
+          "min": -0.5,
+          "max": 0.5,
+          "minTexto": "-0.5",
+          "maxTexto": "0.5"
+        },
+        {
+          "id": "observaciones",
+          "etiqueta": "Observaciones",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "uso": "informe"
+        },
+        {
+          "id": "fotos",
+          "etiqueta": "Fotografías",
+          "tipo": "foto",
+          "obligatorio": false,
+          "uso": "informe",
+          "fotos": {
+            "min": 0
+          }
+        }
+      ],
+      "repeticion": {
+        "min": 1,
+        "rotulo": "Tap {n}"
+      },
+      "rotuloCampoId": "tap"
+    },
+    {
+      "id": "resistencia_devanados",
+      "titulo": "Resistencia de devanados",
+      "tipo": "fija",
+      "permiteNoAplica": true,
+      "campos": [
+        {
+          "id": "r_fase_a",
+          "etiqueta": "Resistencia fase A",
+          "tipo": "numero",
+          "obligatorio": false,
+          "uso": "informe",
+          "unidad": "mΩ"
+        },
+        {
+          "id": "r_fase_b",
+          "etiqueta": "Resistencia fase B",
+          "tipo": "numero",
+          "obligatorio": false,
+          "uso": "informe",
+          "unidad": "mΩ"
+        },
+        {
+          "id": "r_fase_c",
+          "etiqueta": "Resistencia fase C",
+          "tipo": "numero",
+          "obligatorio": false,
+          "uso": "informe",
+          "unidad": "mΩ"
+        },
+        {
+          "id": "observaciones",
+          "etiqueta": "Observaciones",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "uso": "informe"
+        },
+        {
+          "id": "fotos",
+          "etiqueta": "Fotografías",
+          "tipo": "foto",
+          "obligatorio": false,
+          "uso": "informe",
+          "fotos": {
+            "min": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "conexiones_tierra",
+      "titulo": "Conexiones a tierra",
+      "tipo": "fija",
+      "permiteNoAplica": true,
+      "campos": [
+        {
+          "id": "conexiones_ok",
+          "etiqueta": "Conexiones correctas",
+          "tipo": "casilla",
+          "obligatorio": false,
+          "uso": "informe"
+        },
+        {
+          "id": "resistencia_tierra",
+          "etiqueta": "Resistencia tierra",
+          "tipo": "numero",
+          "obligatorio": false,
+          "uso": "informe",
+          "unidad": "Ω"
+        },
+        {
+          "id": "observaciones",
+          "etiqueta": "Observaciones",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "uso": "informe"
+        },
+        {
+          "id": "fotos",
+          "etiqueta": "Fotografías",
+          "tipo": "foto",
+          "obligatorio": false,
+          "uso": "informe",
+          "fotos": {
+            "min": 0
+          }
+        }
+      ]
+    }
+  ],
+  "cierre": [
+    {
+      "id": "conclusiones",
+      "etiqueta": "Conclusiones",
+      "tipo": "texto_largo",
+      "obligatorio": true,
+      "uso": "informe"
+    },
+    {
+      "id": "recomendaciones",
+      "etiqueta": "Recomendaciones",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "uso": "informe"
+    },
+    {
+      "id": "estado_final",
+      "etiqueta": "Estado final del equipo",
+      "tipo": "seleccion",
+      "obligatorio": false,
+      "uso": "informe",
+      "opciones": ["Operativo", "Operativo con observaciones", "Fuera de servicio"]
+    }
+  ]
+}

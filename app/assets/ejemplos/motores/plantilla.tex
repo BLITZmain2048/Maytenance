@@ -1,0 +1,72 @@
+\documentclass[10pt]{article}
+\usepackage{bitacora}
+\input{estilo-informe.tex}
+\begin{document}\begin{titlepage}\thispagestyle{fancy}
+\begin{minipage}{.35\linewidth}\logo{28mm}\end{minipage}\hfill
+\begin{minipage}{.6\linewidth}\raggedleft\Large\orden{empresa_nombre}\end{minipage}
+\vspace{14mm}\begin{center}\Huge\bfseries Informe de mantenimiento\\[5mm]\Large Motores\end{center}\vspace{10mm}
+\begin{tabularx}{\linewidth}{|p{.27\linewidth}|X|}\hline
+Cliente & \orden{cliente} \\ \hline
+Planta & \orden{planta} \\ \hline
+Equipos & \orden{equipos} \\ \hline
+OT & \orden{ot_codigo} \\ \hline
+Fecha de entrega & \orden{fecha_entrega} \\ \hline
+Fecha del informe & \orden{fecha_generacion} \\ \hline
+Técnico & \orden{tecnico_nombre} \\ \hline
+Responsable & \orden{responsable_revision} \\ \hline
+\end{tabularx}\par\bigskip\estadoinforme\vfill\subsection*{Control de revisiones}\tablarevisiones\end{titlepage}\setcounter{page}{2}
+\section*{Índice de actividades}\indiceactividades\clearpage
+\section*{Datos generales}
+Motor tag: \campo{generales.motor_tag}\par
+Potencia: \campo{generales.potencia}\par
+Tensión: \campo{generales.tension}\par
+Velocidad: \campo{generales.velocidad}\par
+\paracadaactividad{inspeccion_visual}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Estado general & \ac{estado_general} & — & — & — \\
+Ventilación correcta & \ac{ventilacion_ok} & — & — & — \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\paracadaactividad{limpieza}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Limpieza realizada & \ac{limpieza_realizada} & — & — & — \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\paracadaactividad{temperaturas}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Temperatura carcasa & \acsinunidad{temp_carcasa} & \acunidad{temp_carcasa} & \accriterio{temp_carcasa} & \acevaluacion{temp_carcasa} \\
+Temperatura rodamiento LA & \acsinunidad{temp_rodamiento_la} & \acunidad{temp_rodamiento_la} & \accriterio{temp_rodamiento_la} & \acevaluacion{temp_rodamiento_la} \\
+Temperatura rodamiento LOA & \acsinunidad{temp_rodamiento_loa} & \acunidad{temp_rodamiento_loa} & \accriterio{temp_rodamiento_loa} & \acevaluacion{temp_rodamiento_loa} \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\subsection*{Resumen: Vibraciones}\filasactividad{vibraciones}{\acnumero & \actitulo & \acestado \\}
+\begin{tabularx}{\linewidth}{lXl}N.º & Instancia & Estado \\ \filasactividadresultado\end{tabularx}
+\paracadaactividad{vibraciones}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Punto & \ac{punto} & — & — & — \\
+Velocidad de vibración & \acsinunidad{velocidad_vibracion} & \acunidad{velocidad_vibracion} & \accriterio{velocidad_vibracion} & \acevaluacion{velocidad_vibracion} \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\paracadaactividad{aislamiento}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Tensión de prueba & \acsinunidad{tension_prueba} & \acunidad{tension_prueba} & \accriterio{tension_prueba} & \acevaluacion{tension_prueba} \\
+Resistencia de aislamiento & \acsinunidad{resistencia_aislamiento} & \acunidad{resistencia_aislamiento} & \accriterio{resistencia_aislamiento} & \acevaluacion{resistencia_aislamiento} \\
+Índice de polarización & \acsinunidad{indice_polarizacion} & \acunidad{indice_polarizacion} & \accriterio{indice_polarizacion} & \acevaluacion{indice_polarizacion} \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\paracadaactividad{corrientes}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Corriente R & \acsinunidad{corriente_r} & \acunidad{corriente_r} & \accriterio{corriente_r} & \acevaluacion{corriente_r} \\
+Corriente S & \acsinunidad{corriente_s} & \acunidad{corriente_s} & \accriterio{corriente_s} & \acevaluacion{corriente_s} \\
+Corriente T & \acsinunidad{corriente_t} & \acunidad{corriente_t} & \accriterio{corriente_t} & \acevaluacion{corriente_t} \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\paracadaactividad{lubricacion}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Lubricado & \ac{lubricado} & — & — & — \\
+Cantidad grasa & \acsinunidad{cantidad_grasa} & \acunidad{cantidad_grasa} & \accriterio{cantidad_grasa} & \acevaluacion{cantidad_grasa} \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\paracadaactividad{alineamiento}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Desalineamiento radial & \acsinunidad{desalineamiento_radial} & \acunidad{desalineamiento_radial} & \accriterio{desalineamiento_radial} & \acevaluacion{desalineamiento_radial} \\
+Desalineamiento angular & \acsinunidad{desalineamiento_angular} & \acunidad{desalineamiento_angular} & \accriterio{desalineamiento_angular} & \acevaluacion{desalineamiento_angular} \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\needspace{40mm}\section*{Cierre}
+Conclusiones: \campo{cierre.conclusiones}\par
+Recomendaciones: \campo{cierre.recomendaciones}\par
+Estado final del equipo: \campo{cierre.estado_final}\par
+\needspace{70mm}\section*{Anexo fotográfico}\anexofotos\end{document}

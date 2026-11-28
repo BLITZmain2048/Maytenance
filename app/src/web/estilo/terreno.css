@@ -1,0 +1,349 @@
+.tecnico:not(.preview-v2) {
+  width: min(100%, 520px);
+  margin-inline: auto;
+  background: var(--superficie);
+}
+.tecnico [id] {
+  scroll-margin-block: 12px 144px;
+}
+.tecnico .top {
+  min-height: 48px;
+  padding: 4px 16px;
+  background: var(--texto);
+  flex-wrap: wrap;
+}
+.tecnico .cuenta {
+  padding: 0;
+  position: relative;
+  border: 0;
+  background: transparent;
+  margin: 0;
+}
+.tecnico .cuenta summary {
+  display: flex;
+  align-items: center;
+  min-height: var(--tactil);
+  gap: 4px;
+  padding: 4px 0;
+  cursor: pointer;
+}
+.cuenta summary::after {
+  content: '▾';
+}
+.cuenta-panel {
+  position: absolute;
+  inset: 100% 0 auto auto;
+  z-index: 8;
+  width: max-content;
+  max-width: min(calc(100vw - 32px), 350px);
+  display: grid;
+  gap: 4px;
+  background: var(--superficie);
+  color: var(--texto);
+  border: 1px solid var(--linea);
+  padding: 8px;
+  --foco: var(--acento);
+}
+.tecnico .cuenta-panel a {
+  display: flex;
+  align-items: center;
+}
+.tecnico
+  :where(button, .boton, summary, select, textarea, input:not([type='checkbox'], [type='radio'])) {
+  min-height: var(--tactil);
+}
+.tecnico main {
+  padding: 0;
+}
+.tecnico h1 {
+  font-size: var(--tipo-xl);
+}
+.tecnico h2 {
+  font-size: var(--tipo-lg);
+}
+.tecnico :is(.mi-trabajo, .terreno-contenido, .trabajo-legacy) {
+  padding: 12px 16px;
+}
+.tecnico .trabajo-legacy:has(.pie-terreno),
+.trabajo-v2 {
+  padding-bottom: 152px;
+}
+.tecnico .orden-contexto {
+  background: var(--panel);
+  padding: 4px 16px 12px;
+  border-bottom: 1px solid var(--linea);
+}
+.tecnico .trabajo-legacy > .orden-contexto {
+  margin: -12px -16px 0;
+}
+.tecnico .orden-contexto h1 {
+  font-size: var(--tipo-lg);
+  margin-block: 4px;
+}
+.orden-contexto p {
+  margin: 0;
+  color: var(--secundario);
+  font-size: var(--tipo-sm);
+}
+.orden-ficha {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.tecnico .orden-movil {
+  background: var(--superficie);
+  padding: 12px;
+  border: 1px solid var(--linea);
+  border-radius: 0;
+  margin-block: 8px;
+}
+.tecnico a.orden-movil:hover {
+  background: var(--seleccion);
+}
+.tecnico .avance {
+  display: grid;
+  gap: 4px;
+  color: var(--secundario);
+  font-size: var(--tipo-sm);
+}
+.tecnico progress {
+  width: 100%;
+  height: 8px;
+  accent-color: var(--acento);
+}
+.tecnico .tec-resumen {
+  margin-top: 8px;
+  padding: 12px 0 4px;
+}
+.tecnico .fila-actividad {
+  min-height: 56px;
+  padding: 8px;
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr) minmax(0, auto);
+  gap: 8px;
+}
+.fila-actividad .inspeccion {
+  justify-self: end;
+}
+.tecnico .subfilas .fila-actividad {
+  grid-template-columns: minmax(0, 1fr) minmax(0, auto);
+}
+.tecnico .subfilas .agregar-instancia {
+  display: flex;
+}
+.tecnico .lista-actividades {
+  margin: 8px 0;
+}
+.tecnico .pestanas-terreno {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid var(--linea);
+}
+.pestanas-terreno button {
+  border: 0;
+  border-radius: 0;
+}
+.pestanas-terreno [aria-current] {
+  background: var(--seleccion);
+  color: var(--acento);
+  border-bottom: 2px solid var(--acento);
+  font-weight: 600;
+}
+.pestanas-terreno button:focus-visible {
+  outline-offset: -4px;
+}
+.tecnico .actividad-cuerpo {
+  padding: 0;
+  margin-block: 8px 16px;
+  scroll-margin-bottom: 144px;
+}
+.tecnico h2[tabindex] {
+  scroll-margin-bottom: 144px;
+}
+.tecnico .actividad-cuerpo legend {
+  padding: 0 0 8px;
+  font-weight: 600;
+}
+.tecnico .campos-terreno {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+.campos-terreno
+  > .campo-entrada:not([data-tipo='numero'], [data-tipo='texto'], [data-tipo='seleccion']) {
+  grid-column: 1 / -1;
+}
+.tecnico .campo-entrada {
+  padding: 0;
+  margin: 0 0 8px;
+  border: 0;
+  min-width: 0;
+}
+.tecnico .campo-entrada fieldset {
+  margin: 4px 0;
+}
+.tecnico .campo-entrada label {
+  font-size: var(--tipo-sm);
+  margin: 0;
+}
+.tecnico .campo-entrada label > span {
+  font-weight: 400;
+}
+.tecnico .campo-entrada .medicion-info {
+  font-size: var(--tipo-xs);
+  color: var(--secundario);
+}
+.tecnico .campo-entrada .fuera-criterio {
+  color: var(--error);
+}
+.campo-unidad {
+  display: flex;
+  align-items: center;
+  padding-inline-end: 8px;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  gap: 4px;
+}
+.campo-unidad input {
+  border: 0;
+  min-width: 0;
+  background: transparent;
+  font-family: var(--mono);
+}
+.campo-unidad:focus-within {
+  outline: 2px solid var(--foco);
+  outline-offset: 2px;
+}
+.campo-unidad input:focus-visible {
+  outline: none;
+}
+.campo-unidad span {
+  color: var(--secundario);
+  font-size: var(--tipo-xs);
+}
+.tecnico .campo-entrada .fotos {
+  gap: 8px;
+}
+.tecnico .campo-entrada .fotos img {
+  height: 64px;
+}
+.tecnico .campo-entrada .fotos figcaption {
+  padding-inline: 4px;
+}
+.acciones-foto button {
+  border-radius: 0;
+}
+.tecnico .evidencias-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.tecnico .evidencias-cabecera p {
+  margin: 0;
+  font-size: var(--tipo-xs);
+}
+.tecnico .opciones-respuesta button {
+  color: var(--acento);
+}
+.tecnico .opciones-respuesta {
+  margin: 0;
+}
+.tecnico .campo-opciones {
+  margin: 0;
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+.tecnico .campo-opciones summary {
+  border: 0;
+  padding: 0;
+  font-size: var(--tipo-xs);
+  color: var(--acento);
+  justify-content: start;
+  font-weight: 400;
+}
+.tecnico .panel-entrega {
+  margin: 0;
+  padding: 12px 0;
+  border: 0;
+}
+.tecnico .sincronizacion-detalle {
+  margin-block: 8px;
+}
+.tecnico .sincronizacion-detalle summary {
+  font-size: var(--tipo-sm);
+  font-weight: 400;
+}
+.tecnico footer.pie-terreno {
+  position: fixed;
+  bottom: 0;
+  inset-inline: 0;
+  margin-inline: auto;
+  width: min(100%, 520px);
+  padding: 8px 16px max(12px, env(safe-area-inset-bottom));
+  z-index: 5;
+  background: var(--panel);
+}
+.pie-terreno p {
+  margin: 0;
+}
+.pie-terreno-acciones {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 8px;
+  margin-top: 8px;
+}
+.pie-terreno-acciones > :only-child {
+  grid-column: 1 / -1;
+}
+.tecnico .pasos-nav {
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.tecnico .estado-campo {
+  font-size: var(--tipo-xs);
+}
+html:has(.pie-terreno) {
+  scroll-padding-bottom: 144px;
+}
+
+.solo-lectores {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.mi-trabajo {
+  padding-bottom: 72px !important;
+}
+.tecnico .actividad-cuerpo h3 {
+  margin-top: 8px;
+}
+.tecnico .campo-entrada .opciones-respuesta small {
+  font-size: var(--tipo-xs);
+}
+
+.tecnico .pestanas-terreno {
+  grid-template-columns: 1fr 1fr;
+}
+.tecnico .orden-contexto a {
+  min-height: 36px;
+}
+
+.tecnico .fila-seccion {
+  background: var(--panel);
+  border-left: 2px solid var(--borde);
+}
+.tecnico .fila-seccion > strong {
+  grid-column: 1 / -1;
+}

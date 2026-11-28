@@ -1,0 +1,45 @@
+:root {
+  --texto: #27292b;
+  --fondo: #ecebe7;
+  --superficie: #ffffff;
+  --acento: #23548a;
+  --borde: #746f68;
+  --correcto: #2e7d4f;
+  --advertencia: #a15c00;
+  --error: #b42318;
+  --neutro: #5f6b73;
+  --panel: color-mix(in srgb, var(--fondo) 52%, var(--superficie));
+  --linea: color-mix(in srgb, var(--borde) 44%, var(--superficie));
+  --seleccion: color-mix(in srgb, var(--acento) 10%, var(--superficie));
+  --acento-hover: color-mix(in srgb, var(--acento) 80%, var(--texto));
+  --secundario: color-mix(in srgb, var(--texto) 77%, var(--superficie));
+  --foco: var(--acento);
+  --tinte-correcto: color-mix(in srgb, var(--correcto) 6%, var(--superficie));
+  --tinte-alerta: color-mix(in srgb, var(--advertencia) 6%, var(--superficie));
+  --tinte-error: color-mix(in srgb, var(--error) 6%, var(--superficie));
+  --sombra: color-mix(in srgb, var(--texto) 16%, transparent);
+  --din: Bahnschrift, 'DIN Alternate', 'Roboto Condensed', 'Segoe UI', system-ui, sans-serif;
+  --texto-ui: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  --mono: 'Cascadia Mono', Consolas, ui-monospace, monospace;
+  --tipo-xs: 12px;
+  --tipo-sm: 13px;
+  --tipo-base: 14px;
+  --tipo-md: 16px;
+  --tipo-lg: 20px;
+  --tipo-xl: 26px;
+  --unidad: 4px;
+  --radio: 3px;
+  --control: 32px;
+  --tactil: 44px;
+
+  /* Nombres que usan los editores existentes. */
+  --bg: var(--fondo);
+  --surface: var(--superficie);
+  --ink: var(--texto);
+  --accent: var(--acento);
+  --accent-dark: var(--acento);
+  --line: var(--linea);
+  --muted: var(--secundario);
+  --dark: var(--texto);
+  --olive: var(--acento);
+}

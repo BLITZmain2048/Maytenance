@@ -1,0 +1,45 @@
+{
+  "name": "bitacora-mantenimiento",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Maytenance: plantillas de informe, formularios de terreno y generación automática de informes.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.0",
+    "@fastify/cookie": "11.1.5",
+    "@fastify/multipart": "10.1.9",
+    "@fastify/static": "11.0.0",
+    "@pdf-lib/fontkit": "1.1.1",
+    "fastify": "5.12.8",
+    "idb": "8.0.4",
+    "jszip": "3.10.2",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router": "8.5.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "6.3.0",
+    "playwright-core": "1.65.1",
+    "typescript": "6.0.3",
+    "vite": "8.4.0",
+    "vitest": "5.1.2",
+    "prettier": "3.10.1"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "node node_modules/typescript/bin/tsc --noEmit",
+    "test": "node node_modules/vitest/vitest.mjs run",
+    "start": "node scripts/start.mjs",
+    "dev": "node scripts/dev.mjs",
+    "sembrar-demo": "node scripts/sembrar-demo.ts",
+    "format": "node node_modules/prettier/bin/prettier.cjs --write src tests scripts tools migrations/*.ts"
+  }
+}

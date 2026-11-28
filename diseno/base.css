@@ -1,0 +1,51 @@
+:root {
+  --din: Bahnschrift, "DIN Alternate", "Roboto Condensed", "Segoe UI", system-ui, sans-serif;
+  --texto-ui: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --mono: "Cascadia Mono", Consolas, ui-monospace, monospace;
+  --foco: #115856;
+  --correcto: #2E7D4F;
+  --advertencia: #A15C00;
+  --error: #B42318;
+  --neutro: #5F6B73;
+}
+
+[data-paleta="placa"] {
+  --texto: #23292D;
+  --fondo: #E8EBED;
+  --superficie: #FFFFFF;
+  --acento: #7E4F12;
+  --borde: #697680;
+}
+
+[data-paleta="tablero"] {
+  --texto: #202C31;
+  --fondo: #E5EBEC;
+  --superficie: #FFFFFF;
+  --acento: #115856;
+  --borde: #64767A;
+  --marca: #AA6239;
+}
+
+[data-paleta="conductor"] {
+  --texto: #27292B;
+  --fondo: #ECEBE7;
+  --superficie: #FFFFFF;
+  --acento: #23548A;
+  --borde: #746F68;
+}
+[data-paleta] {
+  --seleccion: color-mix(in srgb, var(--acento) 9%, var(--superficie));
+  --panel: color-mix(in srgb, var(--fondo) 44%, var(--superficie));
+  --linea: color-mix(in srgb, var(--borde) 42%, var(--superficie));
+  --secundario: color-mix(in srgb, var(--texto) 77%, var(--superficie));
+  --foco: var(--acento);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { color: #202C31; background: #F2F3EF; }
+body { margin: 0; font: 14px/1.45 var(--texto-ui); }
+h1, h2, h3, p, figure, dl, dd { margin: 0; }
+h1, h2, h3 { font-family: var(--din); font-weight: 600; line-height: 1.2; }
+a { color: inherit; text-underline-offset: 3px; }
+code, .codigo { font: 13px/1.45 var(--mono); }
+:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
+[hidden] { display: none !important; }

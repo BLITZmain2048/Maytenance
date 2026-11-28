@@ -1,0 +1,926 @@
+{
+  "pdf": [
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_1"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_2"
+      }
+    },
+    {
+      "campoId": "sistema:cliente",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_3"
+      }
+    },
+    {
+      "campoId": "sistema:planta",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_4"
+      }
+    },
+    {
+      "campoId": "sistema:equipos",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_5"
+      }
+    },
+    {
+      "campoId": "sistema:ot_codigo",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_6"
+      }
+    },
+    {
+      "campoId": "sistema:fecha_entrega",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_7"
+      }
+    },
+    {
+      "campoId": "sistema:fecha_generacion",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_8"
+      }
+    },
+    {
+      "campoId": "sistema:tecnico_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_9"
+      }
+    },
+    {
+      "campoId": "sistema:responsable_revision",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_10"
+      }
+    },
+    {
+      "campoId": "sistema:informe_version",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_11"
+      }
+    },
+    {
+      "campoId": "generales.banco_id",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_14"
+      }
+    },
+    {
+      "campoId": "generales.tecnologia",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_15"
+      }
+    },
+    {
+      "campoId": "generales.tension_nominal",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_16"
+      }
+    },
+    {
+      "campoId": "generales.numero_celdas",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_17"
+      }
+    },
+    {
+      "campoId": "generales.capacidad",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_18"
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.fugas_sulfatacion",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_20"
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.hinchamiento",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_21"
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.ventilacion_sala_ok",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_22"
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.observaciones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_23"
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.fotos",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_24"
+      }
+    },
+    {
+      "campoId": "banco.tension_flotacion",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_26"
+      }
+    },
+    {
+      "campoId": "banco.corriente_flotacion",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_27"
+      }
+    },
+    {
+      "campoId": "banco.temperatura_sala",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_28"
+      }
+    },
+    {
+      "campoId": "banco.observaciones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_29"
+      }
+    },
+    {
+      "campoId": "banco.fotos",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_30"
+      }
+    },
+    {
+      "campoId": "celdas.celda",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_33"
+      }
+    },
+    {
+      "campoId": "celdas.tension_celda",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_34"
+      }
+    },
+    {
+      "campoId": "celdas.tension_celda",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_35"
+      }
+    },
+    {
+      "campoId": "celdas.tension_celda",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_36"
+      }
+    },
+    {
+      "campoId": "celdas.resistencia_interna",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_37"
+      }
+    },
+    {
+      "campoId": "celdas.resistencia_interna",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_38"
+      }
+    },
+    {
+      "campoId": "celdas.resistencia_interna",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_39"
+      }
+    },
+    {
+      "campoId": "celdas.temperatura_borne",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_40"
+      }
+    },
+    {
+      "campoId": "celdas.densidad",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_41"
+      }
+    },
+    {
+      "campoId": "celdas.observaciones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_42"
+      }
+    },
+    {
+      "campoId": "celdas.fotos",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_43"
+      }
+    },
+    {
+      "campoId": "conexiones.reapriete_realizado",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_45"
+      }
+    },
+    {
+      "campoId": "conexiones.torque_aplicado",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_46"
+      }
+    },
+    {
+      "campoId": "conexiones.observaciones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_47"
+      }
+    },
+    {
+      "campoId": "conexiones.fotos",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_48"
+      }
+    },
+    {
+      "campoId": "cargador.estado_cargador",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_50"
+      }
+    },
+    {
+      "campoId": "cargador.alarmas",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_51"
+      }
+    },
+    {
+      "campoId": "cargador.observaciones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_52"
+      }
+    },
+    {
+      "campoId": "cargador.fotos",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_53"
+      }
+    },
+    {
+      "campoId": "cierre.conclusiones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_54"
+      }
+    },
+    {
+      "campoId": "cierre.recomendaciones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_55"
+      }
+    },
+    {
+      "campoId": "cierre.estado_final",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_56"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_1"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_2"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_3"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_4"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_5"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_6"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_7"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_8"
+      }
+    }
+  ],
+  "latex": [
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 6
+      }
+    },
+    {
+      "campoId": "sistema:cliente",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 9
+      }
+    },
+    {
+      "campoId": "sistema:planta",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 10
+      }
+    },
+    {
+      "campoId": "sistema:equipos",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 11
+      }
+    },
+    {
+      "campoId": "sistema:ot_codigo",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 12
+      }
+    },
+    {
+      "campoId": "sistema:fecha_entrega",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 13
+      }
+    },
+    {
+      "campoId": "sistema:fecha_generacion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 14
+      }
+    },
+    {
+      "campoId": "sistema:tecnico_nombre",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 15
+      }
+    },
+    {
+      "campoId": "sistema:responsable_revision",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 16
+      }
+    },
+    {
+      "campoId": "generales.banco_id",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 20
+      }
+    },
+    {
+      "campoId": "generales.tecnologia",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 21
+      }
+    },
+    {
+      "campoId": "generales.tension_nominal",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 22
+      }
+    },
+    {
+      "campoId": "generales.numero_celdas",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 23
+      }
+    },
+    {
+      "campoId": "generales.capacidad",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 24
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.fugas_sulfatacion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 27
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.hinchamiento",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 28
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.ventilacion_sala_ok",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 29
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.observaciones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 30
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.fotos",
+      "destino": {
+        "tipo": "latex",
+        "ref": "fotos",
+        "linea": 30
+      }
+    },
+    {
+      "campoId": "banco.tension_flotacion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 33
+      }
+    },
+    {
+      "campoId": "banco.tension_flotacion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 33
+      }
+    },
+    {
+      "campoId": "banco.tension_flotacion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 33
+      }
+    },
+    {
+      "campoId": "banco.tension_flotacion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 33
+      }
+    },
+    {
+      "campoId": "banco.corriente_flotacion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 34
+      }
+    },
+    {
+      "campoId": "banco.corriente_flotacion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 34
+      }
+    },
+    {
+      "campoId": "banco.corriente_flotacion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 34
+      }
+    },
+    {
+      "campoId": "banco.corriente_flotacion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 34
+      }
+    },
+    {
+      "campoId": "banco.temperatura_sala",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 35
+      }
+    },
+    {
+      "campoId": "banco.temperatura_sala",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 35
+      }
+    },
+    {
+      "campoId": "banco.temperatura_sala",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 35
+      }
+    },
+    {
+      "campoId": "banco.temperatura_sala",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 35
+      }
+    },
+    {
+      "campoId": "banco.observaciones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 36
+      }
+    },
+    {
+      "campoId": "banco.fotos",
+      "destino": {
+        "tipo": "latex",
+        "ref": "fotos",
+        "linea": 36
+      }
+    },
+    {
+      "campoId": "celdas.celda",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 41
+      }
+    },
+    {
+      "campoId": "celdas.tension_celda",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 42
+      }
+    },
+    {
+      "campoId": "celdas.tension_celda",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 42
+      }
+    },
+    {
+      "campoId": "celdas.tension_celda",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 42
+      }
+    },
+    {
+      "campoId": "celdas.tension_celda",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 42
+      }
+    },
+    {
+      "campoId": "celdas.resistencia_interna",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 43
+      }
+    },
+    {
+      "campoId": "celdas.resistencia_interna",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 43
+      }
+    },
+    {
+      "campoId": "celdas.resistencia_interna",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 43
+      }
+    },
+    {
+      "campoId": "celdas.resistencia_interna",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 43
+      }
+    },
+    {
+      "campoId": "celdas.temperatura_borne",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 44
+      }
+    },
+    {
+      "campoId": "celdas.temperatura_borne",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 44
+      }
+    },
+    {
+      "campoId": "celdas.temperatura_borne",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 44
+      }
+    },
+    {
+      "campoId": "celdas.temperatura_borne",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 44
+      }
+    },
+    {
+      "campoId": "celdas.densidad",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 45
+      }
+    },
+    {
+      "campoId": "celdas.densidad",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 45
+      }
+    },
+    {
+      "campoId": "celdas.densidad",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 45
+      }
+    },
+    {
+      "campoId": "celdas.densidad",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 45
+      }
+    },
+    {
+      "campoId": "celdas.observaciones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 46
+      }
+    },
+    {
+      "campoId": "celdas.fotos",
+      "destino": {
+        "tipo": "latex",
+        "ref": "fotos",
+        "linea": 46
+      }
+    },
+    {
+      "campoId": "conexiones.reapriete_realizado",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 49
+      }
+    },
+    {
+      "campoId": "conexiones.torque_aplicado",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 50
+      }
+    },
+    {
+      "campoId": "conexiones.torque_aplicado",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 50
+      }
+    },
+    {
+      "campoId": "conexiones.torque_aplicado",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 50
+      }
+    },
+    {
+      "campoId": "conexiones.torque_aplicado",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 50
+      }
+    },
+    {
+      "campoId": "conexiones.observaciones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 51
+      }
+    },
+    {
+      "campoId": "conexiones.fotos",
+      "destino": {
+        "tipo": "latex",
+        "ref": "fotos",
+        "linea": 51
+      }
+    },
+    {
+      "campoId": "cargador.estado_cargador",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 54
+      }
+    },
+    {
+      "campoId": "cargador.alarmas",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 55
+      }
+    },
+    {
+      "campoId": "cargador.observaciones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 56
+      }
+    },
+    {
+      "campoId": "cargador.fotos",
+      "destino": {
+        "tipo": "latex",
+        "ref": "fotos",
+        "linea": 56
+      }
+    },
+    {
+      "campoId": "cierre.conclusiones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 58
+      }
+    },
+    {
+      "campoId": "cierre.recomendaciones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 59
+      }
+    },
+    {
+      "campoId": "cierre.estado_final",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 60
+      }
+    }
+  ]
+}

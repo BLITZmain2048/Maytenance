@@ -1,0 +1,388 @@
+{
+  "formato": 2,
+  "generales": {
+    "planta_fv": {
+      "estado": "valor",
+      "valor": "PFV Los Maitenes"
+    },
+    "potencia_instalada": {
+      "estado": "valor",
+      "valor": 1200
+    },
+    "numero_strings": {
+      "estado": "valor",
+      "valor": 96
+    }
+  },
+  "cierre": {
+    "conclusiones": {
+      "estado": "valor",
+      "valor": "Operativo con observaciones. Revisar mediciones fuera del criterio de ejemplo."
+    },
+    "recomendaciones": {
+      "estado": "valor",
+      "valor": "Programar revisión en la próxima parada."
+    },
+    "estado_final": {
+      "estado": "valor",
+      "valor": "Operativo con observaciones"
+    }
+  },
+  "actividades": {
+    "inspeccion_modulos": [
+      {
+        "instanciaId": "70598eca-eff3-5025-b288-000abd7cd1dd",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "suciedad": {
+            "estado": "valor",
+            "valor": "Baja"
+          },
+          "roturas": {
+            "estado": "valor",
+            "valor": false
+          },
+          "puntos_calientes": {
+            "estado": "valor",
+            "valor": true
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Se observa un punto caliente en un módulo de la mesa 12."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      }
+    ],
+    "limpieza_modulos": [
+      {
+        "instanciaId": "9ab9753f-8a99-5715-9b4a-d9fdc8ae201d",
+        "orden": 0,
+        "estado": "no_aplica",
+        "campos": {
+          "fotos": {
+            "estado": "valor",
+            "valor": ["paneles-solares"]
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Limpieza ejecutada por el contratista la semana anterior"
+          }
+        },
+        "motivo": "Limpieza ejecutada por el contratista la semana anterior"
+      }
+    ],
+    "strings": [
+      {
+        "instanciaId": "1ccdf2f7-95c5-5925-9ecd-0fc698bbd83b",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "string": {
+            "estado": "valor",
+            "valor": "S-01"
+          },
+          "voc": {
+            "estado": "valor",
+            "valor": 812
+          },
+          "isc": {
+            "estado": "valor",
+            "valor": 10.8
+          },
+          "irradiancia": {
+            "estado": "valor",
+            "valor": 905
+          },
+          "temperatura_modulo": {
+            "estado": "valor",
+            "valor": 48
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": [
+              "paneles-solares",
+              "gabinete-tablero",
+              "placa-caracteristicas",
+              "lectura-termografica"
+            ]
+          }
+        }
+      },
+      {
+        "instanciaId": "0e2a82d8-73be-5b30-b159-f1f008a93076",
+        "orden": 1,
+        "estado": "realizada",
+        "campos": {
+          "string": {
+            "estado": "valor",
+            "valor": "S-02"
+          },
+          "voc": {
+            "estado": "valor",
+            "valor": 809
+          },
+          "isc": {
+            "estado": "valor",
+            "valor": 10.7
+          },
+          "irradiancia": {
+            "estado": "valor",
+            "valor": 905
+          },
+          "temperatura_modulo": {
+            "estado": "valor",
+            "valor": 48
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": [
+              "paneles-solares",
+              "gabinete-tablero",
+              "placa-caracteristicas",
+              "lectura-termografica",
+              "bornes-potencia",
+              "motor-industrial"
+            ]
+          }
+        }
+      },
+      {
+        "instanciaId": "1ccdf2f7-95c5-5925-9ecd-0fc698bb0002",
+        "orden": 2,
+        "estado": "realizada",
+        "campos": {
+          "string": {
+            "estado": "valor",
+            "valor": "S-03"
+          },
+          "voc": {
+            "estado": "valor",
+            "valor": 806
+          },
+          "isc": {
+            "estado": "valor",
+            "valor": 10.9
+          },
+          "irradiancia": {
+            "estado": "valor",
+            "valor": 910
+          },
+          "temperatura_modulo": {
+            "estado": "valor",
+            "valor": 49
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      },
+      {
+        "instanciaId": "1ccdf2f7-95c5-5925-9ecd-0fc698bb0003",
+        "orden": 3,
+        "estado": "realizada",
+        "campos": {
+          "string": {
+            "estado": "valor",
+            "valor": "S-04"
+          },
+          "voc": {
+            "estado": "valor",
+            "valor": 744
+          },
+          "isc": {
+            "estado": "valor",
+            "valor": 10.6
+          },
+          "irradiancia": {
+            "estado": "valor",
+            "valor": 910
+          },
+          "temperatura_modulo": {
+            "estado": "valor",
+            "valor": 49
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      },
+      {
+        "instanciaId": "1ccdf2f7-95c5-5925-9ecd-0fc698bb0004",
+        "orden": 4,
+        "estado": "realizada",
+        "campos": {
+          "string": {
+            "estado": "valor",
+            "valor": "S-05"
+          },
+          "voc": {
+            "estado": "valor",
+            "valor": 811
+          },
+          "isc": {
+            "estado": "valor",
+            "valor": 10.8
+          },
+          "irradiancia": {
+            "estado": "valor",
+            "valor": 915
+          },
+          "temperatura_modulo": {
+            "estado": "valor",
+            "valor": 50
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      }
+    ],
+    "inversores": [
+      {
+        "instanciaId": "e67934ed-bdb6-58ad-847d-b5242fc38708",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "inversor": {
+            "estado": "valor",
+            "valor": "INV-01"
+          },
+          "potencia_activa": {
+            "estado": "valor",
+            "valor": 498
+          },
+          "estado_inversor": {
+            "estado": "valor",
+            "valor": "Operativo"
+          },
+          "alarmas": {
+            "estado": "valor",
+            "valor": "Sin alarmas"
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      },
+      {
+        "instanciaId": "4416fdcc-e8b9-5061-a1b4-432c05aa129d",
+        "orden": 1,
+        "estado": "realizada",
+        "campos": {
+          "inversor": {
+            "estado": "valor",
+            "valor": "INV-02"
+          },
+          "potencia_activa": {
+            "estado": "valor",
+            "valor": 412
+          },
+          "estado_inversor": {
+            "estado": "valor",
+            "valor": "Con alarma"
+          },
+          "alarmas": {
+            "estado": "valor",
+            "valor": "Advertencia de aislamiento DC (código de ejemplo)"
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": ["paneles-solares"]
+          }
+        }
+      }
+    ],
+    "estructura_tierra": [
+      {
+        "instanciaId": "5163dcef-68b8-5a97-a5f0-1c82d7a21fa5",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "estructura_ok": {
+            "estado": "valor",
+            "valor": true
+          },
+          "resistencia_tierra": {
+            "estado": "valor",
+            "valor": 2.8
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": [
+              "paneles-solares",
+              "gabinete-tablero",
+              "placa-caracteristicas",
+              "lectura-termografica"
+            ]
+          }
+        }
+      }
+    ],
+    "tableros_dc_ac": [
+      {
+        "instanciaId": "0b63f276-cef8-5e01-a778-bec8fd7d6849",
+        "orden": 0,
+        "estado": "no_realizada",
+        "campos": {
+          "fotos": {
+            "estado": "valor",
+            "valor": [
+              "paneles-solares",
+              "gabinete-tablero",
+              "placa-caracteristicas",
+              "lectura-termografica",
+              "bornes-potencia",
+              "motor-industrial"
+            ]
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Tablero AC energizado; requiere permiso de desconexión"
+          }
+        },
+        "motivo": "Tablero AC energizado; requiere permiso de desconexión"
+      }
+    ]
+  }
+}

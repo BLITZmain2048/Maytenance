@@ -1,0 +1,67 @@
+\documentclass[10pt]{article}
+\usepackage{bitacora}
+\input{estilo-informe.tex}
+\begin{document}\begin{titlepage}\thispagestyle{fancy}
+\begin{minipage}{.35\linewidth}\logo{28mm}\end{minipage}\hfill
+\begin{minipage}{.6\linewidth}\raggedleft\Large\orden{empresa_nombre}\end{minipage}
+\vspace{14mm}\begin{center}\Huge\bfseries Informe de mantenimiento\\[5mm]\Large Paneles solares\end{center}\vspace{10mm}
+\begin{tabularx}{\linewidth}{|p{.27\linewidth}|X|}\hline
+Cliente & \orden{cliente} \\ \hline
+Planta & \orden{planta} \\ \hline
+Equipos & \orden{equipos} \\ \hline
+OT & \orden{ot_codigo} \\ \hline
+Fecha de entrega & \orden{fecha_entrega} \\ \hline
+Fecha del informe & \orden{fecha_generacion} \\ \hline
+Técnico & \orden{tecnico_nombre} \\ \hline
+Responsable & \orden{responsable_revision} \\ \hline
+\end{tabularx}\par\bigskip\estadoinforme\vfill\subsection*{Control de revisiones}\tablarevisiones\end{titlepage}\setcounter{page}{2}
+\section*{Índice de actividades}\indiceactividades\clearpage
+\section*{Datos generales}
+Planta FV: \campo{generales.planta_fv}\par
+Potencia instalada: \campo{generales.potencia_instalada}\par
+Número strings: \campo{generales.numero_strings}\par
+\paracadaactividad{inspeccion_modulos}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Suciedad & \ac{suciedad} & — & — & — \\
+Se observan roturas & \ac{roturas} & — & — & — \\
+Se observan puntos calientes & \ac{puntos_calientes} & — & — & — \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\paracadaactividad{limpieza_modulos}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Limpieza realizada & \ac{limpieza_realizada} & — & — & — \\
+Método & \ac{metodo} & — & — & — \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\subsection*{Resumen: Strings}\filasactividad{strings}{\acnumero & \actitulo & \acestado \\}
+\begin{tabularx}{\linewidth}{lXl}N.º & Instancia & Estado \\ \filasactividadresultado\end{tabularx}
+\paracadaactividad{strings}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+String & \ac{string} & — & — & — \\
+Voc & \acsinunidad{voc} & \acunidad{voc} & \accriterio{voc} & \acevaluacion{voc} \\
+Isc & \acsinunidad{isc} & \acunidad{isc} & \accriterio{isc} & \acevaluacion{isc} \\
+Irradiancia & \acsinunidad{irradiancia} & \acunidad{irradiancia} & \accriterio{irradiancia} & \acevaluacion{irradiancia} \\
+Temperatura módulo & \acsinunidad{temperatura_modulo} & \acunidad{temperatura_modulo} & \accriterio{temperatura_modulo} & \acevaluacion{temperatura_modulo} \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\subsection*{Resumen: Inversores}\filasactividad{inversores}{\acnumero & \actitulo & \acestado \\}
+\begin{tabularx}{\linewidth}{lXl}N.º & Instancia & Estado \\ \filasactividadresultado\end{tabularx}
+\paracadaactividad{inversores}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Inversor & \ac{inversor} & — & — & — \\
+Potencia activa & \acsinunidad{potencia_activa} & \acunidad{potencia_activa} & \accriterio{potencia_activa} & \acevaluacion{potencia_activa} \\
+Estado inversor & \ac{estado_inversor} & — & — & — \\
+Alarmas & \ac{alarmas} & — & — & — \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\paracadaactividad{estructura_tierra}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Estructura correcta & \ac{estructura_ok} & — & — & — \\
+Resistencia tierra & \acsinunidad{resistencia_tierra} & \acunidad{resistencia_tierra} & \accriterio{resistencia_tierra} & \acevaluacion{resistencia_tierra} \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\paracadaactividad{tableros_dc_ac}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Fusibles correctos & \ac{fusibles_ok} & — & — & — \\
+Protecciones correctas & \ac{protecciones_ok} & — & — & — \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\needspace{40mm}\section*{Cierre}
+Conclusiones: \campo{cierre.conclusiones}\par
+Recomendaciones: \campo{cierre.recomendaciones}\par
+Estado final del equipo: \campo{cierre.estado_final}\par
+\needspace{70mm}\section*{Anexo fotográfico}\anexofotos\end{document}

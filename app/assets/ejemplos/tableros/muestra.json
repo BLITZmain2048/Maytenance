@@ -1,0 +1,296 @@
+{
+  "formato": 2,
+  "generales": {
+    "tablero_id": {
+      "estado": "valor",
+      "valor": "TG-01"
+    },
+    "tension_nominal": {
+      "estado": "valor",
+      "valor": 400
+    },
+    "corriente_nominal": {
+      "estado": "valor",
+      "valor": 250
+    }
+  },
+  "cierre": {
+    "conclusiones": {
+      "estado": "valor",
+      "valor": "Operativo con observaciones. Revisar mediciones fuera del criterio de ejemplo."
+    },
+    "recomendaciones": {
+      "estado": "valor",
+      "valor": "Programar revisión en la próxima parada."
+    },
+    "estado_final": {
+      "estado": "valor",
+      "valor": "Operativo con observaciones"
+    }
+  },
+  "actividades": {
+    "inspeccion_visual": [
+      {
+        "instanciaId": "ae6f895a-1af9-5742-aafa-0a8d68b75025",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "envolvente": {
+            "estado": "valor",
+            "valor": "Bueno"
+          },
+          "rotulacion_ok": {
+            "estado": "valor",
+            "valor": true
+          },
+          "senaletica_ok": {
+            "estado": "valor",
+            "valor": true
+          },
+          "cerraduras_ok": {
+            "estado": "valor",
+            "valor": true
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      }
+    ],
+    "limpieza": [
+      {
+        "instanciaId": "2f55499d-4546-5cf0-afc9-7b2ca4340a8c",
+        "orden": 0,
+        "estado": "no_realizada",
+        "campos": {
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        },
+        "motivo": "Acceso pendiente de autorización del responsable de planta."
+      }
+    ],
+    "reapriete": [
+      {
+        "instanciaId": "8b7ba687-4daf-586b-a871-672f361ab2e2",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "torque_aplicado": {
+            "estado": "valor",
+            "valor": 12
+          },
+          "puntos_reapretados": {
+            "estado": "valor",
+            "valor": 18
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": ["gabinete-tablero"]
+          }
+        }
+      }
+    ],
+    "termografia": [
+      {
+        "instanciaId": "945d7a2f-d6f6-5d69-aaa6-4342e717d953",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "circuito": {
+            "estado": "valor",
+            "valor": "C-1"
+          },
+          "temperatura_max": {
+            "estado": "valor",
+            "valor": 35.0
+          },
+          "delta_t": {
+            "estado": "valor",
+            "valor": 5.0
+          },
+          "carga_porcentaje": {
+            "estado": "valor",
+            "valor": 65
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": [
+              "gabinete-tablero",
+              "placa-caracteristicas",
+              "lectura-termografica",
+              "bornes-potencia"
+            ]
+          }
+        }
+      },
+      {
+        "instanciaId": "7b2cac53-3da0-56c4-bb75-f8f4b5d01976",
+        "orden": 1,
+        "estado": "realizada",
+        "campos": {
+          "circuito": {
+            "estado": "valor",
+            "valor": "C-2"
+          },
+          "temperatura_max": {
+            "estado": "valor",
+            "valor": 71.0
+          },
+          "delta_t": {
+            "estado": "valor",
+            "valor": 11.0
+          },
+          "carga_porcentaje": {
+            "estado": "valor",
+            "valor": 65
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": [
+              "gabinete-tablero",
+              "placa-caracteristicas",
+              "lectura-termografica",
+              "bornes-potencia",
+              "motor-industrial",
+              "banco-baterias"
+            ]
+          }
+        }
+      }
+    ],
+    "protecciones": [
+      {
+        "instanciaId": "0a7accb7-82b5-5cdd-8fa7-3e6a974ff8b1",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "interruptor": {
+            "estado": "valor",
+            "valor": "QF-1"
+          },
+          "corriente_ajuste": {
+            "estado": "valor",
+            "valor": 160
+          },
+          "operacion": {
+            "estado": "valor",
+            "valor": "Correcta"
+          },
+          "prueba_diferencial": {
+            "estado": "valor",
+            "valor": true
+          },
+          "tiempo_disparo": {
+            "estado": "valor",
+            "valor": 28
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      },
+      {
+        "instanciaId": "6bc20bdf-7ae5-548f-8c73-817016e3f7be",
+        "orden": 1,
+        "estado": "realizada",
+        "campos": {
+          "interruptor": {
+            "estado": "valor",
+            "valor": "QF-2"
+          },
+          "corriente_ajuste": {
+            "estado": "valor",
+            "valor": 160
+          },
+          "operacion": {
+            "estado": "valor",
+            "valor": "Correcta"
+          },
+          "prueba_diferencial": {
+            "estado": "valor",
+            "valor": true
+          },
+          "tiempo_disparo": {
+            "estado": "valor",
+            "valor": 28
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": ["gabinete-tablero"]
+          }
+        }
+      }
+    ],
+    "aislamiento": [
+      {
+        "instanciaId": "64c25a42-f279-5980-8767-9168e5bb3c9a",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "tension_prueba": {
+            "estado": "valor",
+            "valor": 1000
+          },
+          "resistencia_aislamiento": {
+            "estado": "valor",
+            "valor": 105.0
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": [
+              "gabinete-tablero",
+              "placa-caracteristicas",
+              "lectura-termografica",
+              "bornes-potencia"
+            ]
+          }
+        }
+      }
+    ],
+    "puesta_tierra": [
+      {
+        "instanciaId": "1cc26bb5-bd9a-5876-8b6a-3e981b9b1a7a",
+        "orden": 0,
+        "estado": "no_aplica",
+        "campos": {
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      }
+    ]
+  }
+}

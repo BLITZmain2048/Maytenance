@@ -1,0 +1,202 @@
+[
+  {
+    "size": [
+      1440,
+      900
+    ],
+    "images": [
+      {
+        "src": "A_taller/capturas/plantilla_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "A_taller/capturas/constructor_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "A_taller/capturas/revision_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "A_taller/capturas/movil_movil.png",
+        "width": 390
+      },
+      {
+        "src": "B_cuaderno/capturas/plantilla_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "B_cuaderno/capturas/constructor_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "B_cuaderno/capturas/revision_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "B_cuaderno/capturas/movil_movil.png",
+        "width": 390
+      },
+      {
+        "src": "C_turno/capturas/plantilla_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "C_turno/capturas/constructor_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "C_turno/capturas/revision_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "C_turno/capturas/movil_movil.png",
+        "width": 390
+      },
+      {
+        "src": "D_registro/capturas/plantilla_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "D_registro/capturas/constructor_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "D_registro/capturas/revision_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "D_registro/capturas/movil_movil.png",
+        "width": 390
+      },
+      {
+        "src": "E_mesa_tecnica/capturas/plantilla_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "E_mesa_tecnica/capturas/constructor_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "E_mesa_tecnica/capturas/revision_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "E_mesa_tecnica/capturas/movil_movil.png",
+        "width": 390
+      }
+    ],
+    "dimensions": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "focus": {
+      "text": "Saltar al contenido",
+      "outline": "solid"
+    },
+    "table": {
+      "scroll": 0,
+      "fixed": true
+    }
+  },
+  {
+    "size": [
+      390,
+      844
+    ],
+    "images": [
+      {
+        "src": "A_taller/capturas/plantilla_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "A_taller/capturas/constructor_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "A_taller/capturas/revision_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "A_taller/capturas/movil_movil.png",
+        "width": 390
+      },
+      {
+        "src": "B_cuaderno/capturas/plantilla_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "B_cuaderno/capturas/constructor_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "B_cuaderno/capturas/revision_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "B_cuaderno/capturas/movil_movil.png",
+        "width": 390
+      },
+      {
+        "src": "C_turno/capturas/plantilla_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "C_turno/capturas/constructor_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "C_turno/capturas/revision_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "C_turno/capturas/movil_movil.png",
+        "width": 390
+      },
+      {
+        "src": "D_registro/capturas/plantilla_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "D_registro/capturas/constructor_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "D_registro/capturas/revision_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "D_registro/capturas/movil_movil.png",
+        "width": 390
+      },
+      {
+        "src": "E_mesa_tecnica/capturas/plantilla_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "E_mesa_tecnica/capturas/constructor_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "E_mesa_tecnica/capturas/revision_escritorio.png",
+        "width": 1440
+      },
+      {
+        "src": "E_mesa_tecnica/capturas/movil_movil.png",
+        "width": 390
+      }
+    ],
+    "dimensions": {
+      "viewport": 390,
+      "width": 390
+    },
+    "focus": {
+      "text": "Saltar al contenido",
+      "outline": "solid"
+    },
+    "table": {
+      "scroll": 300,
+      "fixed": true
+    }
+  }
+]

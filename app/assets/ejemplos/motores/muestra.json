@@ -1,0 +1,356 @@
+{
+  "formato": 2,
+  "generales": {
+    "motor_tag": {
+      "estado": "valor",
+      "valor": "M-204"
+    },
+    "potencia": {
+      "estado": "valor",
+      "valor": 75
+    },
+    "tension": {
+      "estado": "valor",
+      "valor": 400
+    },
+    "velocidad": {
+      "estado": "valor",
+      "valor": 1480
+    }
+  },
+  "cierre": {
+    "conclusiones": {
+      "estado": "valor",
+      "valor": "Operativo con observaciones. Revisar mediciones fuera del criterio de ejemplo."
+    },
+    "recomendaciones": {
+      "estado": "valor",
+      "valor": "Programar revisión en la próxima parada."
+    },
+    "estado_final": {
+      "estado": "valor",
+      "valor": "Operativo con observaciones"
+    }
+  },
+  "actividades": {
+    "inspeccion_visual": [
+      {
+        "instanciaId": "d8e726f3-e5f2-5cfe-ac17-0826fe2b9dcf",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "estado_general": {
+            "estado": "valor",
+            "valor": "Bueno"
+          },
+          "ventilacion_ok": {
+            "estado": "valor",
+            "valor": true
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      }
+    ],
+    "limpieza": [
+      {
+        "instanciaId": "f7192271-130d-5e6c-beb1-6e6a0f044f29",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "fotos": {
+            "estado": "valor",
+            "valor": ["motor-industrial"]
+          },
+          "limpieza_realizada": {
+            "estado": "valor",
+            "valor": true
+          }
+        }
+      }
+    ],
+    "temperaturas": [
+      {
+        "instanciaId": "2b0a0a5a-d71c-5e5f-9cae-fe37a769e781",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "temp_carcasa": {
+            "estado": "valor",
+            "valor": 62
+          },
+          "temp_rodamiento_la": {
+            "estado": "valor",
+            "valor": 58
+          },
+          "temp_rodamiento_loa": {
+            "estado": "valor",
+            "valor": 54
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": ["motor-industrial", "banco-baterias", "paneles-solares", "gabinete-tablero"]
+          }
+        }
+      }
+    ],
+    "vibraciones": [
+      {
+        "instanciaId": "6902a9ce-4abe-560a-be73-0067b9a51a67",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "punto": {
+            "estado": "valor",
+            "valor": "LA horizontal"
+          },
+          "velocidad_vibracion": {
+            "estado": "valor",
+            "valor": 2.1
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": [
+              "motor-industrial",
+              "banco-baterias",
+              "paneles-solares",
+              "gabinete-tablero",
+              "placa-caracteristicas",
+              "lectura-termografica"
+            ]
+          }
+        }
+      },
+      {
+        "instanciaId": "8478b356-55a7-5b2b-ad70-e46b5aebca39",
+        "orden": 1,
+        "estado": "realizada",
+        "campos": {
+          "punto": {
+            "estado": "valor",
+            "valor": "LA vertical"
+          },
+          "velocidad_vibracion": {
+            "estado": "valor",
+            "valor": 1.6
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      },
+      {
+        "instanciaId": "6902a9ce-4abe-560a-be73-0067b9a50002",
+        "orden": 2,
+        "estado": "realizada",
+        "campos": {
+          "punto": {
+            "estado": "valor",
+            "valor": "LA axial"
+          },
+          "velocidad_vibracion": {
+            "estado": "valor",
+            "valor": 1.2
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      },
+      {
+        "instanciaId": "6902a9ce-4abe-560a-be73-0067b9a50003",
+        "orden": 3,
+        "estado": "realizada",
+        "campos": {
+          "punto": {
+            "estado": "valor",
+            "valor": "LOA horizontal"
+          },
+          "velocidad_vibracion": {
+            "estado": "valor",
+            "valor": 3.4
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      },
+      {
+        "instanciaId": "6902a9ce-4abe-560a-be73-0067b9a50004",
+        "orden": 4,
+        "estado": "realizada",
+        "campos": {
+          "punto": {
+            "estado": "valor",
+            "valor": "LOA vertical"
+          },
+          "velocidad_vibracion": {
+            "estado": "valor",
+            "valor": 4.9
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      },
+      {
+        "instanciaId": "6902a9ce-4abe-560a-be73-0067b9a50005",
+        "orden": 5,
+        "estado": "realizada",
+        "campos": {
+          "punto": {
+            "estado": "valor",
+            "valor": "LOA axial"
+          },
+          "velocidad_vibracion": {
+            "estado": "valor",
+            "valor": 1
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      }
+    ],
+    "aislamiento": [
+      {
+        "instanciaId": "262d73ea-f716-532d-83f8-8f399341609f",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "tension_prueba": {
+            "estado": "valor",
+            "valor": 1000
+          },
+          "resistencia_aislamiento": {
+            "estado": "valor",
+            "valor": 850
+          },
+          "indice_polarizacion": {
+            "estado": "valor",
+            "valor": 3.1
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": ["motor-industrial"]
+          }
+        }
+      }
+    ],
+    "corrientes": [
+      {
+        "instanciaId": "46cecaf0-1c93-5b80-8086-dda839bea91d",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "corriente_r": {
+            "estado": "valor",
+            "valor": 118
+          },
+          "corriente_s": {
+            "estado": "valor",
+            "valor": 121
+          },
+          "corriente_t": {
+            "estado": "valor",
+            "valor": 119
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Inspección y mediciones registradas para demostración."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": ["motor-industrial", "banco-baterias", "paneles-solares", "gabinete-tablero"]
+          }
+        }
+      }
+    ],
+    "lubricacion": [
+      {
+        "instanciaId": "4ab729fe-f890-5f55-8d74-f3349216dcfa",
+        "orden": 0,
+        "estado": "no_aplica",
+        "campos": {
+          "fotos": {
+            "estado": "valor",
+            "valor": [
+              "motor-industrial",
+              "banco-baterias",
+              "paneles-solares",
+              "gabinete-tablero",
+              "placa-caracteristicas",
+              "lectura-termografica"
+            ]
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Rodamientos sellados de por vida"
+          }
+        },
+        "motivo": "Rodamientos sellados de por vida"
+      }
+    ],
+    "alineamiento": [
+      {
+        "instanciaId": "902f87a1-a440-5560-9058-df3a011fffe6",
+        "orden": 0,
+        "estado": "no_realizada",
+        "campos": {
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Acople no accesible sin retirar la guarda; se programa para la próxima detención"
+          }
+        },
+        "motivo": "Acople no accesible sin retirar la guarda; se programa para la próxima detención"
+      }
+    ]
+  }
+}

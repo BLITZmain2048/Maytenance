@@ -1,0 +1,433 @@
+.inc3 .layout {
+  grid-template-columns: 190px minmax(0, 1fr);
+}
+.inc3 .workspace {
+  padding: 18px;
+}
+.inc3 .heading {
+  padding: 15px 22px;
+}
+.inc3 h2 {
+  font-size: 19px;
+  margin: 12px 0;
+}
+.inc3 h3 {
+  font-size: 15px;
+  margin: 14px 0;
+}
+.actions,
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 12px 0;
+}
+.acciones h2 {
+  margin-right: auto;
+}
+.dato {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 8px 0;
+  min-width: 0;
+}
+.dato > input,
+.dato > select,
+.dato > textarea {
+  color: var(--ink);
+  width: 100%;
+}
+td small,
+.campo-seleccionar small {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: var(--tipo-xs);
+}
+.destino {
+  display: block;
+  margin: 4px 0;
+  white-space: nowrap;
+}
+.correcto {
+  color: var(--correcto);
+  font-weight: 600;
+}
+.pendiente {
+  color: var(--advertencia);
+}
+.crear-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: end;
+  padding: 16px;
+  background: var(--superficie);
+  border: 1px solid var(--line);
+}
+.usuarios .crear-inline h2 {
+  flex-basis: 100%;
+  margin: 0;
+}
+.usuarios .crear-inline .dato {
+  flex: 1 1 155px;
+  margin: 0;
+}
+.usuarios .crear-inline :is(input, select) {
+  min-height: 42px;
+  margin: 0;
+}
+.usuarios aside.aviso {
+  margin-bottom: 16px;
+}
+.usuarios output {
+  background: var(--superficie);
+  border: 1px solid var(--line);
+  padding: 8px 12px;
+}
+.usuarios td .acciones {
+  margin: 0;
+}
+.constructor-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 20px;
+}
+.paso-constructor,
+.edicion-campo {
+  background: var(--superficie);
+  border: 1px solid var(--line);
+  padding: 15px;
+  margin: 12px 0;
+}
+.fila-campo {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding: 8px 0;
+}
+.fila-campo.activa {
+  border-left: 3px solid var(--accent);
+  padding-left: 8px;
+}
+.campo-seleccionar {
+  flex: 1;
+  text-align: left;
+  border: 0;
+  background: transparent;
+}
+.fila-campo > button:not(.campo-seleccionar) {
+  padding: 5px 7px;
+  font-size: 11px;
+}
+.soltar {
+  font-size: 11px;
+  color: var(--muted);
+  border: 1px dashed var(--line);
+  padding: 10px;
+}
+.movil-preview {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  align-self: start;
+  position: sticky;
+  top: 10px;
+  max-height: 800px;
+  overflow: auto;
+}
+.movil-preview > section {
+  padding: 14px;
+}
+.movil-cabecera {
+  background: var(--texto);
+  color: var(--superficie);
+  padding: 16px;
+  font-size: 13px;
+}
+.campo-entrada {
+  background: var(--superficie);
+  padding: 18px;
+  margin: 14px 0;
+  border: 1px solid var(--line);
+}
+.campo-entrada label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+.campo-entrada label > span {
+  font-size: 12px;
+  color: var(--muted);
+}
+.campo-entrada input:not([type='checkbox']),
+.campo-entrada select,
+.campo-entrada textarea {
+  width: 100%;
+  min-height: 44px;
+  font-size: 16px;
+}
+.campo-entrada input[type='file'] {
+  font-size: 13px;
+}
+.campo-entrada fieldset {
+  margin: 10px 0;
+}
+.opciones-respuesta {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.opciones-respuesta button {
+  font-size: 12px;
+  padding: 5px 9px;
+}
+.opciones-respuesta small {
+  color: var(--muted);
+  font-size: 11px;
+}
+.fotos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.fotos figure {
+  margin: 0;
+  width: 180px;
+}
+.fotos img {
+  width: 180px;
+  height: 130px;
+  object-fit: contain;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+.fotos figcaption {
+  font-size: 12px;
+  margin: 5px 0;
+}
+.fotos button {
+  width: 100%;
+  font-size: 12px;
+}
+.repetir {
+  padding: 8px 0;
+}
+.repetir input {
+  display: block;
+  font-size: 11px !important;
+}
+.orden-movil {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  background: var(--superficie);
+  border: 1px solid var(--line);
+  padding: 20px;
+  margin: 16px 0;
+}
+.orden-movil h2 {
+  font-size: 19px;
+  margin: 12px 0;
+}
+.orden-movil p {
+  font-size: 13px;
+}
+.orden-movil strong {
+  color: var(--secundario);
+}
+.tecnico main {
+  margin: 0 auto;
+}
+.tecnico h1 {
+  margin-top: 10px;
+}
+.tecnico h2 {
+  font-size: 21px;
+}
+.tecnico progress {
+  width: 100%;
+  accent-color: var(--acento);
+  margin-bottom: 18px;
+}
+.tecnico .eyebrow {
+  margin-top: 22px;
+}
+.guardado {
+  font-size: 12px;
+  color: var(--secundario);
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.pasos-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0;
+}
+.pasos-nav button[aria-current='step'] {
+  border-color: var(--acento);
+  background: var(--seleccion);
+}
+.tecnico .primary {
+  background: var(--acento);
+  border-color: var(--acento);
+}
+.tecnico .tec-guardar {
+  position: sticky;
+  bottom: 0;
+  background: var(--panel);
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+.tecnico .tec-guardar button {
+  flex: 1;
+}
+.tecnico details {
+  background: var(--superficie);
+  padding: 14px;
+  border: 1px solid var(--line);
+}
+.tecnico summary {
+  cursor: pointer;
+  min-height: 30px;
+}
+.instruccion {
+  border-left: 3px solid var(--acento);
+  padding: 15px;
+  background: var(--seleccion);
+  margin: 14px 0;
+}
+@media (max-width: 1150px) {
+  .inc3 .layout {
+    grid-template-columns: 150px minmax(0, 1fr);
+  }
+  .constructor-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .movil-preview {
+    position: static;
+    max-width: 390px;
+  }
+}
+@media (max-width: 700px) {
+  .inc3 .layout {
+    display: block;
+  }
+  .inc3 .tree nav {
+    display: flex;
+    overflow: auto;
+  }
+  .inc3 .tree a {
+    padding: 12px 8px;
+    white-space: nowrap;
+  }
+  .inc3 .workspace {
+    padding: 12px;
+  }
+  .fila-campo {
+    flex-wrap: wrap;
+  }
+  .campo-seleccionar {
+    min-width: 160px;
+  }
+  .acciones {
+    gap: 8px;
+  }
+  .tecnico main {
+    padding: 20px 14px;
+  }
+  .tecnico .campo-entrada {
+    padding: 16px;
+  }
+  .dato {
+    width: 100%;
+  }
+  .tecnico .fotos figure,
+  .tecnico .fotos img {
+    width: 100%;
+  }
+  .tecnico .fotos img {
+    height: 190px;
+  }
+  .fotos {
+    display: block;
+  }
+}
+
+.inc3 input,
+.tecnico input {
+  margin-bottom: 0;
+}
+input[type='checkbox'] {
+  min-height: 18px;
+  padding: 0;
+}
+.dato > label {
+  margin-bottom: 0;
+  font-weight: 400;
+}
+.inc3 .destino {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  margin: 3px 12px 3px 0;
+  font-size: 12px;
+  font-weight: 400;
+}
+.tecnico .tec-guardar {
+  position: static;
+}
+.visor-pdf {
+  background: var(--fondo);
+  padding: 14px;
+}
+.visor-pdf canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  background: var(--superficie);
+  box-shadow: 0 1px 6px var(--sombra);
+}
+.visor-pdf .acciones {
+  background: var(--superficie);
+  padding: 10px;
+}
+.skip:not(:focus) {
+  transform: translateY(-200vh);
+}
+
+.visor-pdf canvas {
+  height: auto !important;
+}
+
+.opciones-respuesta button {
+  border: 0;
+  background: transparent;
+  padding: 3px 6px;
+  text-decoration: underline;
+  font-size: 12px;
+}
+
+.menus details {
+  position: relative;
+}
+.menus summary {
+  cursor: pointer;
+  padding: 5px 10px;
+}
+.menus details[open] a {
+  display: block;
+  padding: 10px;
+  background: var(--panel);
+  color: var(--texto);
+}
+.menus details[open] {
+  z-index: 20;
+}

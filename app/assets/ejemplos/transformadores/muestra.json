@@ -1,0 +1,378 @@
+{
+  "formato": 2,
+  "generales": {
+    "transformador_id": {
+      "estado": "valor",
+      "valor": "TR-01"
+    },
+    "potencia": {
+      "estado": "valor",
+      "valor": 630
+    },
+    "relacion_nominal": {
+      "estado": "valor",
+      "valor": "13,2/0,4 kV"
+    },
+    "tipo": {
+      "estado": "valor",
+      "valor": "En aceite"
+    }
+  },
+  "cierre": {
+    "conclusiones": {
+      "estado": "valor",
+      "valor": "Operativo con observaciones. Revisar mediciones fuera del criterio de ejemplo."
+    },
+    "recomendaciones": {
+      "estado": "valor",
+      "valor": "Programar revisión en la próxima parada."
+    },
+    "estado_final": {
+      "estado": "valor",
+      "valor": "Operativo con observaciones"
+    }
+  },
+  "actividades": {
+    "inspeccion_visual": [
+      {
+        "instanciaId": "918a80e9-28f1-5fe9-bf28-355a95f29c81",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "fugas": {
+            "estado": "valor",
+            "valor": "Sin fugas"
+          },
+          "estado_pintura": {
+            "estado": "valor",
+            "valor": "Bueno"
+          },
+          "silicagel": {
+            "estado": "valor",
+            "valor": "Normal"
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      }
+    ],
+    "aceite": [
+      {
+        "instanciaId": "ed35238a-4405-5990-b677-10481c7a7ce9",
+        "orden": 0,
+        "estado": "no_realizada",
+        "campos": {
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        },
+        "motivo": "Acceso pendiente de autorización del responsable de planta."
+      }
+    ],
+    "aislamiento": [
+      {
+        "instanciaId": "62d13033-394c-5a0f-89d2-d34cf3396250",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "configuracion": {
+            "estado": "valor",
+            "valor": "AT–BT"
+          },
+          "tension_prueba": {
+            "estado": "valor",
+            "valor": 5000
+          },
+          "r_1min": {
+            "estado": "valor",
+            "valor": 2400
+          },
+          "r_10min": {
+            "estado": "valor",
+            "valor": 5800
+          },
+          "indice_polarizacion": {
+            "estado": "valor",
+            "valor": 2.4
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": ["lectura-termografica"]
+          }
+        }
+      },
+      {
+        "instanciaId": "e8c2c068-c245-59d2-b813-2f6ba8fff6f7",
+        "orden": 1,
+        "estado": "realizada",
+        "campos": {
+          "configuracion": {
+            "estado": "valor",
+            "valor": "AT–Tierra"
+          },
+          "tension_prueba": {
+            "estado": "valor",
+            "valor": 5000
+          },
+          "r_1min": {
+            "estado": "valor",
+            "valor": 2100
+          },
+          "r_10min": {
+            "estado": "valor",
+            "valor": 4300
+          },
+          "indice_polarizacion": {
+            "estado": "valor",
+            "valor": 2
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": [
+              "lectura-termografica",
+              "bornes-potencia",
+              "motor-industrial",
+              "banco-baterias"
+            ]
+          }
+        }
+      },
+      {
+        "instanciaId": "62d13033-394c-5a0f-89d2-d34cf3390002",
+        "orden": 2,
+        "estado": "realizada",
+        "campos": {
+          "configuracion": {
+            "estado": "valor",
+            "valor": "BT–Tierra"
+          },
+          "tension_prueba": {
+            "estado": "valor",
+            "valor": 1000
+          },
+          "r_1min": {
+            "estado": "valor",
+            "valor": 900
+          },
+          "r_10min": {
+            "estado": "valor",
+            "valor": 1400
+          },
+          "indice_polarizacion": {
+            "estado": "valor",
+            "valor": 1.6
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      }
+    ],
+    "relacion_transformacion": [
+      {
+        "instanciaId": "bec93c6a-459d-5423-8cdb-164bdcd72adf",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "tap": {
+            "estado": "valor",
+            "valor": "Tap 1 (+5 %)"
+          },
+          "relacion_medida": {
+            "estado": "valor",
+            "valor": 34.67
+          },
+          "desviacion": {
+            "estado": "valor",
+            "valor": 0.03
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": [
+              "lectura-termografica",
+              "bornes-potencia",
+              "motor-industrial",
+              "banco-baterias",
+              "paneles-solares",
+              "gabinete-tablero"
+            ]
+          }
+        }
+      },
+      {
+        "instanciaId": "4f6ea963-b293-5c37-a57d-5e81df185343",
+        "orden": 1,
+        "estado": "realizada",
+        "campos": {
+          "tap": {
+            "estado": "valor",
+            "valor": "Tap 2 (+2,5 %)"
+          },
+          "relacion_medida": {
+            "estado": "valor",
+            "valor": 33.84
+          },
+          "desviacion": {
+            "estado": "valor",
+            "valor": 0.06
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      },
+      {
+        "instanciaId": "bec93c6a-459d-5423-8cdb-164bdcd70002",
+        "orden": 2,
+        "estado": "realizada",
+        "campos": {
+          "tap": {
+            "estado": "valor",
+            "valor": "Tap 3 (nominal)"
+          },
+          "relacion_medida": {
+            "estado": "valor",
+            "valor": 33.02
+          },
+          "desviacion": {
+            "estado": "valor",
+            "valor": 0.06
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      },
+      {
+        "instanciaId": "bec93c6a-459d-5423-8cdb-164bdcd70003",
+        "orden": 3,
+        "estado": "realizada",
+        "campos": {
+          "tap": {
+            "estado": "valor",
+            "valor": "Tap 4 (−2,5 %)"
+          },
+          "relacion_medida": {
+            "estado": "valor",
+            "valor": 32.1
+          },
+          "desviacion": {
+            "estado": "valor",
+            "valor": -0.73
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      },
+      {
+        "instanciaId": "bec93c6a-459d-5423-8cdb-164bdcd70004",
+        "orden": 4,
+        "estado": "realizada",
+        "campos": {
+          "tap": {
+            "estado": "valor",
+            "valor": "Tap 5 (−5 %)"
+          },
+          "relacion_medida": {
+            "estado": "valor",
+            "valor": 31.36
+          },
+          "desviacion": {
+            "estado": "valor",
+            "valor": 0.03
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      }
+    ],
+    "resistencia_devanados": [
+      {
+        "instanciaId": "70972eb8-5d25-5c62-ad5f-ed1080a35174",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "r_fase_a": {
+            "estado": "valor",
+            "valor": 12.1
+          },
+          "r_fase_b": {
+            "estado": "valor",
+            "valor": 12.2
+          },
+          "r_fase_c": {
+            "estado": "valor",
+            "valor": 12.3
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": ["lectura-termografica"]
+          }
+        }
+      }
+    ],
+    "conexiones_tierra": [
+      {
+        "instanciaId": "99455841-2b91-5de8-b01a-eda54e10342f",
+        "orden": 0,
+        "estado": "no_aplica",
+        "campos": {
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      }
+    ]
+  }
+}

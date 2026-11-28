@@ -1,0 +1,14 @@
+app/node_modules/
+app/datos/
+app/.tmp/
+app/dist/
+.herramientas/
+propuestas/**/_temporales/
+*.log
+.env
+_temporales/
+
+datos/
+node_modules/
+.tmp/
+dist/

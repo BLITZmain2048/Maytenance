@@ -1,0 +1,106 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{bitacora}[2026/11/27 v2 Datos de mantenimiento]
+\RequirePackage{fontspec}
+\setmainfont{DejaVuSans.ttf}[Path=fuentes/,BoldFont=DejaVuSans-Bold.ttf]
+\RequirePackage{graphicx}
+\newcommand{\bitacoravacio}{—}
+% Referencias desconocidas producen un error.
+\newcommand{\bitacora@def}[2]{%
+  \expandafter\def\csname bitacora@dato@#1\endcsname{#2}%
+}
+\newcommand{\bitacora@get}[1]{%
+  \ifcsname bitacora@dato@#1\endcsname
+    \csname bitacora@dato@#1\endcsname
+  \else
+    \PackageError{bitacora}{Referencia inexistente: #1}{Revise el formulario}%
+  \fi
+}
+\newcommand{\campo}[1]{\bitacora@get{#1}}
+% Los datos de sistema tienen un espacio de nombres independiente.
+\newcommand{\orden}[1]{\bitacora@get{orden@#1}}
+\newcommand{\campounidad}[1]{\bitacora@get{#1@unidad}}
+\newcommand{\camposinunidad}[1]{\bitacora@get{#1@sinunidad}}
+% Una foto por índice; cero fotos muestra el valor vacío.
+\newcommand{\foto}[3][1]{%
+  \ifcsname bitacora@dato@#2@cantidad\endcsname
+    \ifnum\bitacora@get{#2@cantidad}=0\relax
+      \bitacoravacio
+    \else
+      \ifcsname bitacora@dato@#2@foto@#1\endcsname
+        \includegraphics[width=#3]{\bitacora@get{#2@foto@#1}}%
+      \else
+        \PackageError{bitacora}{Foto inexistente: #2 indice #1}{Revise las fotos}%
+      \fi
+    \fi
+  \else
+    \PackageError{bitacora}{Referencia inexistente: #2}{Revise el formulario}%
+  \fi
+}
+\newcount\bitacora@indice
+% Termina los números antes de expandir la siguiente instrucción.
+\newcommand{\fotos}[2]{%
+  \ifcsname bitacora@dato@#1@cantidad\endcsname
+    \ifnum\bitacora@get{#1@cantidad}=0\relax
+      \bitacoravacio
+    \else
+      \begingroup
+        \bitacora@indice=1\relax
+        \loop
+          \foto[\the\bitacora@indice]{#1}{#2}\par
+          \advance\bitacora@indice by 1\relax
+        \ifnum\bitacora@indice<\numexpr\bitacora@get{#1@cantidad}+1\relax
+        \repeat
+      \endgroup
+    \fi
+  \else
+    \PackageError{bitacora}{Referencia inexistente: #1}{Revise el formulario}%
+  \fi
+}
+
+\ExplSyntaxOn
+\NewDocumentCommand{\bitacoraRecorrer}{m +m}{
+ \exp_args:Nv \clist_map_inline:nn {bitacora@dato@lista@#1}
+ {\group_begin: \cs_set:Npn \bitacora@actual {##1} #2 \group_end:}
+}
+\ExplSyntaxOff
+\newcommand{\paracadaactividad}[2]{\bitacoraRecorrer{#1}{#2}}
+\newcommand{\todasactividades}[1]{\bitacoraRecorrer{todas}{#1}}
+% Preparar las filas ANTES de abrir la alineación. Congelar cada instancia
+% con expansión protegida conserva el texto escapado y los comandos robustos.
+\newcommand{\filasactividadresultado}{}
+\newcommand{\filasactividad}[2]{%
+  \global\let\filasactividadresultado\@empty
+  \begingroup
+    \let\\\relax
+    \bitacoraRecorrer{#1}{%
+      \protected@edef\bitacora@fila{#2}%
+      \expandafter\g@addto@macro\expandafter\filasactividadresultado\expandafter{\bitacora@fila}%
+    }%
+  \endgroup
+}
+\newcommand{\filastodasactividades}[1]{\filasactividad{todas}{#1}}
+\newcommand{\actitulo}{\bitacora@get{ac@\bitacora@actual @titulo}}
+\newcommand{\acnumero}{\bitacora@get{ac@\bitacora@actual @numero}}
+\newcommand{\acestado}{\bitacora@get{ac@\bitacora@actual @estado}}
+\newcommand{\acmotivo}{\bitacora@get{ac@\bitacora@actual @motivo}}
+\newcommand{\bitacora@acget}[1]{\ifcsname bitacora@dato@ac@\bitacora@actual @#1\endcsname\bitacora@get{ac@\bitacora@actual @#1}\else\bitacoravacio\fi}
+\newcommand{\ac}[1]{\bitacora@acget{#1}}
+\newcommand{\acsinunidad}[1]{\bitacora@acget{#1@sinunidad}}
+\RequirePackage{xcolor}
+\newcommand{\acevaluacion}[1]{\begingroup\edef\bitacora@eval{\bitacora@acget{#1@evaluacion}}\def\bitacora@fuera{Fuera}\def\bitacora@dentro{Dentro}\ifx\bitacora@eval\bitacora@fuera\textcolor{red}{\textbf{Fuera}}\else\ifx\bitacora@eval\bitacora@dentro\textbf{Dentro}\else\bitacora@eval\fi\fi\endgroup}
+\newcommand{\acunidad}[1]{\bitacora@acget{#1@unidad}}
+\newcommand{\acfoto}[3][1]{\ifcsname bitacora@dato@ac@\bitacora@actual @#2@cantidad\endcsname\foto[#1]{ac@\bitacora@actual @#2}{#3}\else\bitacoravacio\fi}
+\newcommand{\acfotos}[2]{\ifcsname bitacora@dato@ac@\bitacora@actual @#1@cantidad\endcsname\fotos{ac@\bitacora@actual @#1}{#2}\else\bitacoravacio\fi}
+\newcommand{\acgrilla}[1]{\bitacora@acget{#1@grilla}}
+\newcommand{\siactividad}[3]{\edef\bitacora@estado{\bitacora@get{ac@\bitacora@actual @estadoid}}\def\bitacora@comparar{#1}\ifx\bitacora@estado\bitacora@comparar #2 \else #3 \fi}
+\newcommand{\indiceactividades}{%
+  \filastodasactividades{\acnumero & \actitulo & \acestado \\}%
+  \begin{tabular}{rll}N.º & Actividad & Estado \\ \filasactividadresultado\end{tabular}%
+}
+\newcommand{\estadoinforme}{\bitacora@get{estadoinforme}}
+\newcommand{\tablarevisiones}{\bitacora@get{revisiones}}
+\newcommand{\anexofotos}{\bitacora@get{anexos}}
+\newcommand{\logo}[1]{\edef\bitacora@logo{\bitacora@get{logo}}\ifx\bitacora@logo\@empty\else\includegraphics[height=#1]{\bitacora@logo}\fi}
+\input{bitacora-datos.tex}
+
+\newcommand{\accriterio}[1]{\bitacora@acget{#1@criterio}}

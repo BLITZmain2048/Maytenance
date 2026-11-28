@@ -1,0 +1,675 @@
+.cabecera-panel,
+.acciones {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+.acciones {
+  justify-content: flex-start;
+}
+.taller .cabecera-panel :is(h2, h3),
+.taller .panel > :is(h2, h3):first-child {
+  margin: 0;
+}
+.taller .panel {
+  padding: 16px;
+}
+.taller .registro-ordenes {
+  padding: 16px 24px;
+}
+.cabecera-panel .dato {
+  flex-direction: row;
+  align-items: center;
+  width: auto;
+  white-space: nowrap;
+}
+.cabecera-panel .dato > select {
+  width: auto;
+}
+[data-seleccionada='true'] > td {
+  background: var(--seleccion);
+}
+[data-seleccionada='true'] > td:first-child {
+  box-shadow: inset 2px 0 var(--acento);
+}
+.registro-ordenes tr[data-seleccionada] {
+  cursor: pointer;
+}
+.seleccionar-orden,
+.biblioteca td button {
+  color: var(--acento);
+  padding: 0 2px;
+  border: 0;
+  background: transparent;
+  text-align: start;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.biblioteca td button {
+  font: inherit;
+}
+.registro-ordenes .fecha-tabla {
+  font-variant-numeric: tabular-nums;
+}
+.registro-ordenes :is(th, td):last-child {
+  text-align: right;
+}
+.seguimiento-orden,
+.biblioteca,
+.grupo-propiedades {
+  padding-top: 12px;
+  border-top: 1px solid var(--linea);
+}
+.tabla-scroll > table {
+  margin: 12px 0;
+}
+.contenido-propiedades {
+  padding: 16px;
+  overflow-wrap: anywhere;
+}
+.contenido-propiedades :is(p, dd) {
+  margin-top: 4px;
+}
+.contenido-propiedades .grupo-propiedades,
+.vacio > :is(button, .boton) {
+  margin-top: 12px;
+}
+.taller legend {
+  font: 600 var(--tipo-md)/1.2 var(--din);
+}
+.form-orden > fieldset,
+.organizacion > fieldset {
+  padding: 12px 0;
+  margin-block: 16px;
+  border-top: 1px solid var(--linea);
+}
+.form-orden legend,
+.organizacion legend {
+  padding-inline-end: 8px;
+}
+.campos-grupo {
+  display: grid;
+  gap: 0 16px;
+  grid-template-columns: repeat(auto-fit, minmax(min(160px, 100%), 1fr));
+}
+.taller .organizacion {
+  max-width: 680px;
+}
+.organizacion img {
+  display: block;
+  margin-block: 12px;
+  object-fit: contain;
+  max-height: 100px;
+}
+.taller .usuarios .crear-inline {
+  background: var(--panel);
+  margin-bottom: 20px;
+}
+.taller .usuarios .crear-inline :is(input, select) {
+  min-height: var(--control);
+}
+.taller .tabla-scroll {
+  border-radius: 0;
+}
+.vinculacion .campos-vinculacion .dato {
+  flex: 1 1 260px;
+}
+.vinculacion td:nth-child(3) {
+  min-width: 180px;
+}
+.vinculacion .destino {
+  white-space: normal;
+  gap: 4px;
+}
+.vinculacion li {
+  overflow-wrap: anywhere;
+}
+.revision-orden > * + * {
+  margin-top: 16px;
+}
+.revision-orden > a:first-child {
+  display: inline-flex;
+}
+.resumen-revision {
+  display: flex;
+  gap: 12px 24px;
+  flex-wrap: wrap;
+  border-block: 1px solid var(--linea);
+  padding-block: 12px;
+  margin-block: 12px;
+}
+.resumen-revision dd {
+  margin: 4px 0 0;
+}
+.resumen-revision dd p {
+  margin: 0;
+}
+.revision-paso {
+  padding: 16px;
+  background: var(--superficie);
+  border: 1px solid var(--linea);
+}
+.revision-paso article {
+  padding-block: 12px;
+}
+.revision-paso article + article {
+  border-top: 1px solid var(--linea);
+}
+.revision-paso h4 {
+  display: inline-block;
+  margin: 0 12px 8px 0;
+}
+.mediciones-revision {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 0 12px;
+}
+.mediciones-revision > div {
+  min-width: 0;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--linea);
+  overflow-wrap: anywhere;
+}
+.mediciones-revision > div:has(.galeria-revision) {
+  grid-column: 1 / -1;
+}
+.mediciones-revision dd {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  margin: 4px 0 0;
+}
+.mediciones-revision small {
+  flex-basis: 100%;
+  font-size: var(--tipo-xs);
+}
+.galeria-revision {
+  display: grid;
+  width: 100%;
+  gap: 8px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 144px), 1fr));
+}
+.galeria-revision button {
+  flex-direction: column;
+  align-items: start;
+  text-align: start;
+  padding: 4px;
+  min-width: 0;
+}
+.galeria-revision img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: var(--panel);
+}
+.visor-evidencia {
+  max-width: min(800px, calc(100vw - 32px));
+  color: var(--texto);
+  border: 1px solid var(--borde);
+  background: var(--superficie);
+  padding: 16px;
+}
+.visor-evidencia::backdrop {
+  background: color-mix(in srgb, var(--texto) 75%, transparent);
+}
+.visor-evidencia img {
+  display: block;
+  margin: 12px auto;
+  max-width: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+}
+.historial-informes td .acciones {
+  margin: 0;
+}
+.preview-pdf {
+  margin-top: 16px;
+  background: var(--superficie);
+  padding: 16px;
+  border: 1px solid var(--linea);
+}
+.editor-grid {
+  display: grid;
+  grid-template-columns: 196px minmax(0, 1fr) 244px;
+  border: 1px solid var(--linea);
+}
+.papel-scroll {
+  padding: 16px;
+  overflow: auto;
+  height: 620px;
+  background: var(--panel);
+}
+.papel-centro {
+  min-width: 100%;
+  width: max-content;
+}
+.pdfstage {
+  position: relative;
+  margin-inline: auto;
+  background: var(--superficie);
+  border: 1px solid var(--linea);
+  touch-action: none;
+  outline-offset: 2px;
+}
+.pdfstage canvas {
+  display: block;
+  pointer-events: none;
+}
+.zona {
+  position: absolute;
+  border: 1px dashed var(--acento);
+  background: var(--seleccion);
+  cursor: move;
+  touch-action: none;
+}
+.zona img {
+  width: 100%;
+  height: 100%;
+  opacity: 0.65;
+  pointer-events: none;
+}
+.rotulo-zona {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding-inline: 2px;
+  position: absolute;
+  inset: 0 auto auto 0;
+  font-size: var(--tipo-xs);
+  background: var(--superficie);
+  color: var(--acento);
+  pointer-events: none;
+  max-width: 100%;
+}
+.rotulo-zona .icono {
+  width: 12px;
+  height: 12px;
+  flex: none;
+}
+.rotulo-zona span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.identidad-zona {
+  overflow-wrap: anywhere;
+}
+.identidad-zona small {
+  display: block;
+  color: var(--secundario);
+}
+.zona.seleccionada {
+  border: 2px solid var(--acento);
+}
+.asa {
+  position: absolute;
+  right: -5px;
+  bottom: -5px;
+  width: 12px;
+  height: 12px;
+  background: var(--acento);
+  border: 1px solid var(--superficie);
+  cursor: nwse-resize;
+}
+.secciones-pdf,
+.zona-props {
+  background: var(--superficie);
+  padding: 12px;
+  max-height: 620px;
+  overflow: auto;
+}
+.secciones-pdf {
+  border-right: 1px solid var(--linea);
+}
+.secciones-pdf summary,
+.zona-props h3 {
+  font: 600 var(--tipo-md)/1.2 var(--din);
+}
+.seccion-pdf,
+.controles-zona h4 {
+  border-top: 1px solid var(--linea);
+  margin: 8px 0 0;
+  padding-top: 8px;
+}
+.seccion-pdf :is(button, select) {
+  width: 100%;
+}
+.zona-props {
+  border-left: 1px solid var(--linea);
+}
+.coordenadas-zona {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 8px;
+}
+.coordenadas-zona .dato:first-child {
+  grid-column: 1 / -1;
+}
+.cabecera-editor {
+  margin-bottom: 8px;
+}
+.cabecera-editor .dato {
+  margin: 0;
+}
+.herramientas-pdf {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+.herramientas-pdf .dato {
+  flex-direction: row;
+  align-items: center;
+  width: auto;
+  gap: 6px;
+  margin: 0;
+}
+.herramientas-pdf .dato > select {
+  width: auto;
+}
+.menu-insertar {
+  position: relative;
+}
+.zonas-insertables {
+  position: absolute;
+  inset: calc(100% + 4px) auto auto 0;
+  z-index: 5;
+  display: grid;
+  min-width: max-content;
+  padding: 4px;
+  border: 1px solid var(--linea);
+  background: var(--superficie);
+  box-shadow: 0 4px 12px var(--sombra);
+}
+.modo-zona {
+  font-size: var(--tipo-sm);
+  color: var(--acento);
+}
+.seccion-pdf label {
+  display: block;
+  margin-top: 6px;
+  font-size: var(--tipo-sm);
+}
+.seccion-pdf select {
+  display: block;
+  margin-top: 4px;
+}
+@media (max-width: 600px) {
+  .zonas-insertables {
+    inset-inline: auto 0;
+  }
+}
+.latex-columnas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.latex-columnas > div {
+  background: var(--panel);
+  border: 1px solid var(--linea);
+  min-width: 0;
+}
+.taller .latex-columnas h3,
+.taller .mensajes-latex h3 {
+  background: var(--superficie);
+  border-bottom: 1px solid var(--linea);
+  padding: 8px 12px;
+  margin: 0;
+}
+.codigo-latex {
+  display: flex;
+  background: var(--superficie);
+  height: 280px;
+}
+.codigo-latex pre,
+.codigo-latex textarea {
+  font: var(--tipo-base)/21px var(--mono);
+  margin: 0;
+  padding: 8px;
+  white-space: pre;
+  tab-size: 2;
+}
+.codigo-latex pre {
+  flex: 0 0 44px;
+  overflow: hidden;
+  text-align: right;
+  background: var(--panel);
+  border-right: 1px solid var(--linea);
+  color: var(--secundario);
+}
+.codigo-latex textarea {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  resize: none;
+  overflow: auto;
+}
+.vista-latex > p,
+.mensajes-latex > p {
+  padding: 8px 12px;
+}
+.vista-latex .visor-pdf {
+  max-height: 300px;
+  overflow: auto;
+  padding: 0 12px 12px;
+}
+.vista-latex .visor-pdf .acciones {
+  margin: 0 0 8px;
+}
+.referencias-latex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 8px;
+}
+.referencias-latex button {
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
+}
+.mensajes-latex {
+  margin: 12px 0;
+  border: 1px solid var(--linea);
+  border-top: 2px solid var(--acento);
+  background: var(--texto);
+  color: var(--superficie);
+  --foco: var(--superficie);
+  max-height: 260px;
+  overflow: auto;
+}
+.mensajes-latex table {
+  margin: 0;
+}
+.mensajes-latex td {
+  overflow-wrap: anywhere;
+}
+.estado-motor-latex {
+  background: var(--superficie);
+  border: 1px solid var(--linea);
+  padding: 8px 12px;
+  overflow-wrap: anywhere;
+}
+.estado-motor-latex p {
+  margin: 0;
+}
+.estado-motor-latex dl {
+  margin-top: 8px;
+  display: grid;
+  grid-template-columns: minmax(80px, auto) minmax(0, 1fr);
+  gap: 4px 12px;
+}
+.estado-motor-latex dd {
+  margin: 0;
+}
+.configuracion-latex label {
+  min-width: 0;
+  max-width: 100%;
+}
+.configuracion-latex select {
+  margin-left: 4px;
+}
+.editor-latex .configuracion-latex {
+  padding-block: 8px;
+}
+.arbol-secciones .acciones-secciones {
+  border-top: 1px solid var(--linea);
+  padding-top: 6px;
+}
+.arbol-secciones .fila-seleccionable.actividad-arbol {
+  margin-left: 0;
+  padding-left: 24px;
+}
+.tabla-campos td:first-child {
+  overflow-wrap: anywhere;
+}
+.tabla-campos .seleccionada td:first-child {
+  box-shadow: inset 3px 0 var(--acento);
+}
+@media (max-width: 1100px) {
+  .editor-grid {
+    grid-template-columns: minmax(0, 1fr) 224px;
+  }
+  .secciones-pdf {
+    grid-column: 1 / -1;
+    border-right: 0;
+    border-bottom: 1px solid var(--linea);
+    max-height: 196px;
+  }
+  .seccion-pdf {
+    display: inline-block;
+    vertical-align: top;
+    max-width: 100%;
+    min-width: min(176px, 100%);
+    margin-right: 8px;
+  }
+}
+@media (max-width: 700px) {
+  .taller .registro-ordenes {
+    padding: 12px;
+  }
+  .registro-ordenes table:has(.seleccionar-orden) :is(thead, tbody, tr, td) {
+    display: block;
+  }
+  .registro-ordenes table:has(.seleccionar-orden) thead {
+    position: absolute;
+    overflow: hidden;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+  }
+  .registro-ordenes table:has(.seleccionar-orden) tr {
+    border-bottom: 1px solid var(--linea);
+  }
+  .registro-ordenes td[data-columna] {
+    display: grid !important;
+    grid-template-columns: 64px minmax(0, 1fr);
+    justify-items: start;
+    align-items: center;
+    height: auto;
+    min-height: 32px;
+    border: 0;
+    text-align: start;
+  }
+  .registro-ordenes td[data-columna]::before {
+    content: attr(data-columna);
+    color: var(--secundario);
+    font-family: var(--din);
+  }
+  .registro-ordenes [data-seleccionada='true'] > td {
+    box-shadow: inset 2px 0 var(--acento);
+  }
+  .editor-grid,
+  .latex-columnas {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .papel-scroll {
+    height: 420px;
+  }
+  .zona-props {
+    border-left: 0;
+    border-top: 1px solid var(--linea);
+    max-height: none;
+  }
+  .configuracion-latex select {
+    margin: 4px 0 0;
+  }
+  .biblioteca td:last-child {
+    min-width: 160px;
+  }
+}
+
+.taller .mensajes-latex :is(h3, table, th) {
+  background: var(--texto);
+  color: var(--superficie);
+}
+.mensajes-latex :is(td, th, h3) {
+  border-color: color-mix(in srgb, var(--superficie) 35%, var(--texto));
+}
+.mensajes-latex button {
+  min-height: 24px;
+}
+.vista-latex:has(.aviso) .visor-pdf {
+  max-height: 260px;
+}
+
+.seleccionar-orden,
+.biblioteca td button {
+  min-height: 26px;
+  white-space: nowrap;
+}
+.seguimiento-orden .tabla-scroll {
+  max-height: 264px;
+}
+.seguimiento-orden th {
+  position: sticky;
+  top: 0;
+}
+.enlace-propiedades {
+  display: none;
+}
+.form-orden > fieldset {
+  padding-bottom: 4px;
+}
+.form-orden .publicacion-nueva {
+  grid-column: span 2;
+}
+@media (min-width: 901px) {
+  .form-orden .campos-grupo {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .form-orden .campos-grupo.programacion {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .taller .enlace-propiedades {
+    display: inline-flex;
+  }
+  .form-orden .publicacion-nueva {
+    grid-column: 1 / -1;
+  }
+}
+
+.destinos-editables summary {
+  cursor: pointer;
+  color: var(--acento);
+  padding-block: 4px;
+}
+.opciones-zonas {
+  max-height: 172px;
+  overflow: auto;
+  border: 1px solid var(--linea);
+  background: var(--panel);
+  padding: 4px 8px;
+}
+.vinculacion td small {
+  display: inline-block;
+  margin: 0 8px 0 0;
+}
+@media (min-width: 701px) and (max-width: 900px) {
+  .seguimiento-orden .tabla-scroll {
+    max-height: 372px;
+  }
+}

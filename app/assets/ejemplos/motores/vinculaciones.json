@@ -1,0 +1,1173 @@
+{
+  "pdf": [
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_1"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_2"
+      }
+    },
+    {
+      "campoId": "sistema:cliente",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_3"
+      }
+    },
+    {
+      "campoId": "sistema:planta",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_4"
+      }
+    },
+    {
+      "campoId": "sistema:equipos",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_5"
+      }
+    },
+    {
+      "campoId": "sistema:ot_codigo",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_6"
+      }
+    },
+    {
+      "campoId": "sistema:fecha_entrega",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_7"
+      }
+    },
+    {
+      "campoId": "sistema:fecha_generacion",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_8"
+      }
+    },
+    {
+      "campoId": "sistema:tecnico_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_9"
+      }
+    },
+    {
+      "campoId": "sistema:responsable_revision",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_10"
+      }
+    },
+    {
+      "campoId": "sistema:informe_version",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_11"
+      }
+    },
+    {
+      "campoId": "generales.motor_tag",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_14"
+      }
+    },
+    {
+      "campoId": "generales.potencia",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_15"
+      }
+    },
+    {
+      "campoId": "generales.tension",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_16"
+      }
+    },
+    {
+      "campoId": "generales.velocidad",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_17"
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.estado_general",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_19"
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.ventilacion_ok",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_20"
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.observaciones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_21"
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.fotos",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_22"
+      }
+    },
+    {
+      "campoId": "limpieza.limpieza_realizada",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_24"
+      }
+    },
+    {
+      "campoId": "limpieza.observaciones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_25"
+      }
+    },
+    {
+      "campoId": "limpieza.fotos",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_26"
+      }
+    },
+    {
+      "campoId": "temperaturas.temp_carcasa",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_28"
+      }
+    },
+    {
+      "campoId": "temperaturas.temp_rodamiento_la",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_29"
+      }
+    },
+    {
+      "campoId": "temperaturas.temp_rodamiento_loa",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_30"
+      }
+    },
+    {
+      "campoId": "temperaturas.observaciones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_31"
+      }
+    },
+    {
+      "campoId": "temperaturas.fotos",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_32"
+      }
+    },
+    {
+      "campoId": "vibraciones.punto",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_35"
+      }
+    },
+    {
+      "campoId": "vibraciones.velocidad_vibracion",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_36"
+      }
+    },
+    {
+      "campoId": "vibraciones.velocidad_vibracion",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_37"
+      }
+    },
+    {
+      "campoId": "vibraciones.velocidad_vibracion",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_38"
+      }
+    },
+    {
+      "campoId": "vibraciones.observaciones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_39"
+      }
+    },
+    {
+      "campoId": "vibraciones.fotos",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_40"
+      }
+    },
+    {
+      "campoId": "aislamiento.tension_prueba",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_42"
+      }
+    },
+    {
+      "campoId": "aislamiento.resistencia_aislamiento",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_43"
+      }
+    },
+    {
+      "campoId": "aislamiento.indice_polarizacion",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_44"
+      }
+    },
+    {
+      "campoId": "aislamiento.observaciones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_45"
+      }
+    },
+    {
+      "campoId": "aislamiento.fotos",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_46"
+      }
+    },
+    {
+      "campoId": "corrientes.corriente_r",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_48"
+      }
+    },
+    {
+      "campoId": "corrientes.corriente_s",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_49"
+      }
+    },
+    {
+      "campoId": "corrientes.corriente_t",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_50"
+      }
+    },
+    {
+      "campoId": "corrientes.observaciones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_51"
+      }
+    },
+    {
+      "campoId": "corrientes.fotos",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_52"
+      }
+    },
+    {
+      "campoId": "lubricacion.lubricado",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_54"
+      }
+    },
+    {
+      "campoId": "lubricacion.cantidad_grasa",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_55"
+      }
+    },
+    {
+      "campoId": "lubricacion.observaciones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_56"
+      }
+    },
+    {
+      "campoId": "lubricacion.fotos",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_57"
+      }
+    },
+    {
+      "campoId": "alineamiento.desalineamiento_radial",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_59"
+      }
+    },
+    {
+      "campoId": "alineamiento.desalineamiento_angular",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_60"
+      }
+    },
+    {
+      "campoId": "alineamiento.observaciones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_61"
+      }
+    },
+    {
+      "campoId": "alineamiento.fotos",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_62"
+      }
+    },
+    {
+      "campoId": "cierre.conclusiones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_63"
+      }
+    },
+    {
+      "campoId": "cierre.recomendaciones",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_64"
+      }
+    },
+    {
+      "campoId": "cierre.estado_final",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "zona_65"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_1"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_2"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_3"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_4"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_5"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_6"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_7"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_8"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_9"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_10"
+      }
+    },
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "zona",
+        "zonaId": "empresa_11"
+      }
+    }
+  ],
+  "latex": [
+    {
+      "campoId": "sistema:empresa_nombre",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 6
+      }
+    },
+    {
+      "campoId": "sistema:cliente",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 9
+      }
+    },
+    {
+      "campoId": "sistema:planta",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 10
+      }
+    },
+    {
+      "campoId": "sistema:equipos",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 11
+      }
+    },
+    {
+      "campoId": "sistema:ot_codigo",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 12
+      }
+    },
+    {
+      "campoId": "sistema:fecha_entrega",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 13
+      }
+    },
+    {
+      "campoId": "sistema:fecha_generacion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 14
+      }
+    },
+    {
+      "campoId": "sistema:tecnico_nombre",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 15
+      }
+    },
+    {
+      "campoId": "sistema:responsable_revision",
+      "destino": {
+        "tipo": "latex",
+        "ref": "orden",
+        "linea": 16
+      }
+    },
+    {
+      "campoId": "generales.motor_tag",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 20
+      }
+    },
+    {
+      "campoId": "generales.potencia",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 21
+      }
+    },
+    {
+      "campoId": "generales.tension",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 22
+      }
+    },
+    {
+      "campoId": "generales.velocidad",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 23
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.estado_general",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 26
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.ventilacion_ok",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 27
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.observaciones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 28
+      }
+    },
+    {
+      "campoId": "inspeccion_visual.fotos",
+      "destino": {
+        "tipo": "latex",
+        "ref": "fotos",
+        "linea": 28
+      }
+    },
+    {
+      "campoId": "limpieza.limpieza_realizada",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 31
+      }
+    },
+    {
+      "campoId": "limpieza.observaciones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 32
+      }
+    },
+    {
+      "campoId": "limpieza.fotos",
+      "destino": {
+        "tipo": "latex",
+        "ref": "fotos",
+        "linea": 32
+      }
+    },
+    {
+      "campoId": "temperaturas.temp_carcasa",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 35
+      }
+    },
+    {
+      "campoId": "temperaturas.temp_carcasa",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 35
+      }
+    },
+    {
+      "campoId": "temperaturas.temp_carcasa",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 35
+      }
+    },
+    {
+      "campoId": "temperaturas.temp_carcasa",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 35
+      }
+    },
+    {
+      "campoId": "temperaturas.temp_rodamiento_la",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 36
+      }
+    },
+    {
+      "campoId": "temperaturas.temp_rodamiento_la",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 36
+      }
+    },
+    {
+      "campoId": "temperaturas.temp_rodamiento_la",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 36
+      }
+    },
+    {
+      "campoId": "temperaturas.temp_rodamiento_la",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 36
+      }
+    },
+    {
+      "campoId": "temperaturas.temp_rodamiento_loa",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 37
+      }
+    },
+    {
+      "campoId": "temperaturas.temp_rodamiento_loa",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 37
+      }
+    },
+    {
+      "campoId": "temperaturas.temp_rodamiento_loa",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 37
+      }
+    },
+    {
+      "campoId": "temperaturas.temp_rodamiento_loa",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 37
+      }
+    },
+    {
+      "campoId": "temperaturas.observaciones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 38
+      }
+    },
+    {
+      "campoId": "temperaturas.fotos",
+      "destino": {
+        "tipo": "latex",
+        "ref": "fotos",
+        "linea": 38
+      }
+    },
+    {
+      "campoId": "vibraciones.punto",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 43
+      }
+    },
+    {
+      "campoId": "vibraciones.velocidad_vibracion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 44
+      }
+    },
+    {
+      "campoId": "vibraciones.velocidad_vibracion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 44
+      }
+    },
+    {
+      "campoId": "vibraciones.velocidad_vibracion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 44
+      }
+    },
+    {
+      "campoId": "vibraciones.velocidad_vibracion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 44
+      }
+    },
+    {
+      "campoId": "vibraciones.observaciones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 45
+      }
+    },
+    {
+      "campoId": "vibraciones.fotos",
+      "destino": {
+        "tipo": "latex",
+        "ref": "fotos",
+        "linea": 45
+      }
+    },
+    {
+      "campoId": "aislamiento.tension_prueba",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 48
+      }
+    },
+    {
+      "campoId": "aislamiento.tension_prueba",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 48
+      }
+    },
+    {
+      "campoId": "aislamiento.tension_prueba",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 48
+      }
+    },
+    {
+      "campoId": "aislamiento.tension_prueba",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 48
+      }
+    },
+    {
+      "campoId": "aislamiento.resistencia_aislamiento",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 49
+      }
+    },
+    {
+      "campoId": "aislamiento.resistencia_aislamiento",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 49
+      }
+    },
+    {
+      "campoId": "aislamiento.resistencia_aislamiento",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 49
+      }
+    },
+    {
+      "campoId": "aislamiento.resistencia_aislamiento",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 49
+      }
+    },
+    {
+      "campoId": "aislamiento.indice_polarizacion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 50
+      }
+    },
+    {
+      "campoId": "aislamiento.indice_polarizacion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 50
+      }
+    },
+    {
+      "campoId": "aislamiento.indice_polarizacion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 50
+      }
+    },
+    {
+      "campoId": "aislamiento.indice_polarizacion",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 50
+      }
+    },
+    {
+      "campoId": "aislamiento.observaciones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 51
+      }
+    },
+    {
+      "campoId": "aislamiento.fotos",
+      "destino": {
+        "tipo": "latex",
+        "ref": "fotos",
+        "linea": 51
+      }
+    },
+    {
+      "campoId": "corrientes.corriente_r",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 54
+      }
+    },
+    {
+      "campoId": "corrientes.corriente_r",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 54
+      }
+    },
+    {
+      "campoId": "corrientes.corriente_r",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 54
+      }
+    },
+    {
+      "campoId": "corrientes.corriente_r",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 54
+      }
+    },
+    {
+      "campoId": "corrientes.corriente_s",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 55
+      }
+    },
+    {
+      "campoId": "corrientes.corriente_s",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 55
+      }
+    },
+    {
+      "campoId": "corrientes.corriente_s",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 55
+      }
+    },
+    {
+      "campoId": "corrientes.corriente_s",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 55
+      }
+    },
+    {
+      "campoId": "corrientes.corriente_t",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 56
+      }
+    },
+    {
+      "campoId": "corrientes.corriente_t",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 56
+      }
+    },
+    {
+      "campoId": "corrientes.corriente_t",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 56
+      }
+    },
+    {
+      "campoId": "corrientes.corriente_t",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 56
+      }
+    },
+    {
+      "campoId": "corrientes.observaciones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 57
+      }
+    },
+    {
+      "campoId": "corrientes.fotos",
+      "destino": {
+        "tipo": "latex",
+        "ref": "fotos",
+        "linea": 57
+      }
+    },
+    {
+      "campoId": "lubricacion.lubricado",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 60
+      }
+    },
+    {
+      "campoId": "lubricacion.cantidad_grasa",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 61
+      }
+    },
+    {
+      "campoId": "lubricacion.cantidad_grasa",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 61
+      }
+    },
+    {
+      "campoId": "lubricacion.cantidad_grasa",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 61
+      }
+    },
+    {
+      "campoId": "lubricacion.cantidad_grasa",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 61
+      }
+    },
+    {
+      "campoId": "lubricacion.observaciones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 62
+      }
+    },
+    {
+      "campoId": "lubricacion.fotos",
+      "destino": {
+        "tipo": "latex",
+        "ref": "fotos",
+        "linea": 62
+      }
+    },
+    {
+      "campoId": "alineamiento.desalineamiento_radial",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 65
+      }
+    },
+    {
+      "campoId": "alineamiento.desalineamiento_radial",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 65
+      }
+    },
+    {
+      "campoId": "alineamiento.desalineamiento_radial",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 65
+      }
+    },
+    {
+      "campoId": "alineamiento.desalineamiento_radial",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 65
+      }
+    },
+    {
+      "campoId": "alineamiento.desalineamiento_angular",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 66
+      }
+    },
+    {
+      "campoId": "alineamiento.desalineamiento_angular",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 66
+      }
+    },
+    {
+      "campoId": "alineamiento.desalineamiento_angular",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 66
+      }
+    },
+    {
+      "campoId": "alineamiento.desalineamiento_angular",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 66
+      }
+    },
+    {
+      "campoId": "alineamiento.observaciones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 67
+      }
+    },
+    {
+      "campoId": "alineamiento.fotos",
+      "destino": {
+        "tipo": "latex",
+        "ref": "fotos",
+        "linea": 67
+      }
+    },
+    {
+      "campoId": "cierre.conclusiones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 69
+      }
+    },
+    {
+      "campoId": "cierre.recomendaciones",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 70
+      }
+    },
+    {
+      "campoId": "cierre.estado_final",
+      "destino": {
+        "tipo": "latex",
+        "ref": "campo",
+        "linea": 71
+      }
+    }
+  ]
+}

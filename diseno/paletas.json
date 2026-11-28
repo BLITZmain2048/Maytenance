@@ -1,0 +1,186 @@
+{
+  "paletas": [
+    {
+      "id": "placa",
+      "nombre": "Placa",
+      "descripcion": "Grafito y acero con ámbar de señalización oscurecido.",
+      "colores": [
+        {
+          "rol": "texto",
+          "nombre": "Grafito",
+          "hex": "#23292D",
+          "uso": "Texto y barra de título"
+        },
+        {
+          "rol": "fondo",
+          "nombre": "Acero claro",
+          "hex": "#E8EBED",
+          "uso": "Fondo de trabajo"
+        },
+        {
+          "rol": "superficie",
+          "nombre": "Blanco de placa",
+          "hex": "#FFFFFF",
+          "uso": "Hoja y campos"
+        },
+        {
+          "rol": "acento",
+          "nombre": "Ámbar de señalización",
+          "hex": "#7E4F12",
+          "uso": "Acción primaria, selección y foco"
+        },
+        {
+          "rol": "borde",
+          "nombre": "Acero templado",
+          "hex": "#697680",
+          "uso": "Contornos de controles"
+        }
+      ]
+    },
+    {
+      "id": "tablero",
+      "nombre": "Tablero",
+      "descripcion": "Petróleo sobre grises fríos y un detalle de cobre en la marca.",
+      "colores": [
+        {
+          "rol": "texto",
+          "nombre": "Pizarra fría",
+          "hex": "#202C31",
+          "uso": "Texto y barra de título"
+        },
+        {
+          "rol": "fondo",
+          "nombre": "Gris de gabinete",
+          "hex": "#E5EBEC",
+          "uso": "Fondo de trabajo"
+        },
+        {
+          "rol": "superficie",
+          "nombre": "Blanco de gabinete",
+          "hex": "#FFFFFF",
+          "uso": "Hoja y campos"
+        },
+        {
+          "rol": "acento",
+          "nombre": "Petróleo",
+          "hex": "#115856",
+          "uso": "Acción primaria, selección y foco"
+        },
+        {
+          "rol": "borde",
+          "nombre": "Zinc",
+          "hex": "#64767A",
+          "uso": "Contornos de controles"
+        },
+        {
+          "rol": "marca",
+          "nombre": "Cobre de borne",
+          "hex": "#AA6239",
+          "uso": "Detalle del símbolo sobre la barra oscura"
+        }
+      ]
+    },
+    {
+      "id": "conductor",
+      "nombre": "Conductor",
+      "descripcion": "Azul IEC como referencia visual, con carbón y gris piedra.",
+      "colores": [
+        {
+          "rol": "texto",
+          "nombre": "Carbón",
+          "hex": "#27292B",
+          "uso": "Texto y barra de título"
+        },
+        {
+          "rol": "fondo",
+          "nombre": "Gris piedra",
+          "hex": "#ECEBE7",
+          "uso": "Fondo de trabajo"
+        },
+        {
+          "rol": "superficie",
+          "nombre": "Blanco mineral",
+          "hex": "#FFFFFF",
+          "uso": "Hoja y campos"
+        },
+        {
+          "rol": "acento",
+          "nombre": "Azul de conductor",
+          "hex": "#23548A",
+          "uso": "Acción primaria, selección y foco"
+        },
+        {
+          "rol": "borde",
+          "nombre": "Pizarra mineral",
+          "hex": "#746F68",
+          "uso": "Contornos de controles"
+        }
+      ]
+    },
+    {
+      "id": "taller",
+      "nombre": "Taller actual",
+      "descripcion": "Referencia de la propuesta A.",
+      "colores": [
+        {
+          "rol": "texto",
+          "nombre": "Tinta Taller",
+          "hex": "#252826",
+          "uso": "Texto"
+        },
+        {
+          "rol": "fondo",
+          "nombre": "Banco de trabajo",
+          "hex": "#ECEDEB",
+          "uso": "Fondo de trabajo"
+        },
+        {
+          "rol": "superficie",
+          "nombre": "Blanco de hoja",
+          "hex": "#FFFFFF",
+          "uso": "Hoja y campos"
+        },
+        {
+          "rol": "acento",
+          "nombre": "Cobre Taller",
+          "hex": "#A85D31",
+          "uso": "Selección y marca en la propuesta A"
+        },
+        {
+          "rol": "borde",
+          "nombre": "Gris de división",
+          "hex": "#C5CBC3",
+          "uso": "Divisores"
+        },
+        {
+          "rol": "primario",
+          "nombre": "Cobre oscuro",
+          "hex": "#87451F",
+          "uso": "Acción primaria en la propuesta A"
+        }
+      ]
+    }
+  ],
+  "estados": [
+    {
+      "nombre": "Correcto",
+      "hex": "#2E7D4F",
+      "uso": "Realizada, completada o sincronizada"
+    },
+    {
+      "nombre": "Advertencia",
+      "hex": "#A15C00",
+      "uso": "En terreno o requiere revisión"
+    },
+    {
+      "nombre": "Error",
+      "hex": "#B42318",
+      "uso": "Con incidencias y acciones de peligro"
+    },
+    {
+      "nombre": "Neutro",
+      "hex": "#5F6B73",
+      "uso": "Asignada, borrador o no aplica"
+    }
+  ]
+}

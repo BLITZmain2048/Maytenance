@@ -1,0 +1,44 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage{array}
+\usepackage{bitacora}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\begin{document}
+{\small \orden{empresa_nombre}}\par
+{\LARGE\bfseries Informe técnico de inspección}\par
+\rule{\textwidth}{0.6pt}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.18\linewidth}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}p{0.30\linewidth}@{}}
+  \textbf{OT:} & \orden{ot_codigo} & \textbf{Equipo:} & \orden{ot_equipo} \\
+  \textbf{Técnico:} & \orden{tecnico_nombre} & \textbf{Fecha:} & \campo{fecha_inspeccion} \\
+  \textbf{Ubicación:} & \orden{ot_ubicacion} & \textbf{Generado:} & \orden{fecha_generacion} \\
+  \textbf{Código de placa:} & \campo{equipo_codigo} & &
+\end{tabular}\par
+\section*{Mediciones y condición}
+\begin{tabular}{@{}p{0.40\textwidth}p{0.32\textwidth}p{0.15\textwidth}@{}}
+  \hline
+  \textbf{Variable} & \textbf{Resultado} & \textbf{Unidad} \\
+  \hline
+  Temperatura de carcasa & \camposinunidad{temperatura_carcasa} & \campounidad{temperatura_carcasa} \\
+  Estado general & \campo{estado_general} & — \\
+  Limpieza & \campo{limpieza_ok} & — \\
+  \hline
+\end{tabular}
+\section*{Evidencia fotográfica}
+\begin{minipage}[t]{0.47\textwidth}
+  \centering
+  \foto{foto_placa}{\linewidth}\par
+  \small Figura 1. Placa del equipo.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\textwidth}
+  \centering
+  \foto{foto_resultado}{\linewidth}\par
+  \small Figura 2. Resultado de la intervención.
+\end{minipage}
+\section*{Observaciones}
+\campo{observaciones}
+\vfill
+\rule{\textwidth}{0.4pt}\par
+{\small Generado con Maytenance}
+\end{document}

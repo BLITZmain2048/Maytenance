@@ -1,0 +1,48 @@
+\documentclass[10pt]{article}
+\usepackage{bitacora}
+\input{estilo-informe.tex}
+\begin{document}\begin{titlepage}\thispagestyle{fancy}
+\begin{minipage}{.35\linewidth}\logo{28mm}\end{minipage}\hfill
+\begin{minipage}{.6\linewidth}\raggedleft\Large\orden{empresa_nombre}\end{minipage}
+\vspace{14mm}\begin{center}\Huge\bfseries Informe de mantenimiento\\[5mm]\Large Genérica multiactividad\end{center}\vspace{10mm}
+\begin{tabularx}{\linewidth}{|p{.27\linewidth}|X|}\hline
+Cliente & \orden{cliente} \\ \hline
+Planta & \orden{planta} \\ \hline
+Equipos & \orden{equipos} \\ \hline
+OT & \orden{ot_codigo} \\ \hline
+Fecha de entrega & \orden{fecha_entrega} \\ \hline
+Fecha del informe & \orden{fecha_generacion} \\ \hline
+Técnico & \orden{tecnico_nombre} \\ \hline
+Responsable & \orden{responsable_revision} \\ \hline
+\end{tabularx}\par\bigskip\estadoinforme\vfill\subsection*{Control de revisiones}\tablarevisiones\end{titlepage}\setcounter{page}{2}
+\section*{Índice de actividades}\indiceactividades\clearpage
+\section*{Datos generales}
+Contacto cliente: \campo{generales.contacto_cliente}\par
+Condiciones trabajo: \campo{generales.condiciones_trabajo}\par
+\paracadaactividad{seguridad}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Permiso trabajo & \ac{permiso_trabajo} & — & — & — \\
+Bloqueo aplicado & \ac{bloqueo_aplicado} & — & — & — \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\paracadaactividad{inspeccion_inicial}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Estado general & \ac{estado_general} & — & — & — \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\subsection*{Resumen: Tarea}\filasactividad{tarea}{\acnumero & \actitulo & \acestado \\}
+\begin{tabularx}{\linewidth}{lXl}N.º & Instancia & Estado \\ \filasactividadresultado\end{tabularx}
+\paracadaactividad{tarea}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Descripción & \ac{descripcion} & — & — & — \\
+Resultado & \ac{resultado} & — & — & — \\
+Medición & \acsinunidad{medicion} & \ac{unidad_medicion} & \accriterio{medicion} & \acevaluacion{medicion} \\
+Unidad medicion & \ac{unidad_medicion} & — & — & — \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\paracadaactividad{prueba_final}{\needspace{65mm}\section*{\actitulo}Estado: \acestado\par\siactividad{no_realizada}{Motivo: \acmotivo\par}{}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.24\linewidth}Xll>{\raggedright\arraybackslash}p{.15\linewidth}}\toprule Variable & Valor & Unidad & Criterio de ejemplo & Evaluación \\\midrule
+Prueba funcional & \ac{prueba_funcional} & — & — & — \\
+\bottomrule\end{tabularx}\par Observaciones: \ac{observaciones}\par\acgrilla{fotos}}
+\needspace{40mm}\section*{Cierre}
+Conclusiones: \campo{cierre.conclusiones}\par
+Recomendaciones: \campo{cierre.recomendaciones}\par
+Estado final del equipo: \campo{cierre.estado_final}\par
+\needspace{70mm}\section*{Anexo fotográfico}\anexofotos\end{document}

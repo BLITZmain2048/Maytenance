@@ -1,0 +1,188 @@
+{
+  "formato": 2,
+  "generales": {
+    "contacto_cliente": {
+      "estado": "valor",
+      "valor": "María Muñoz, supervisora"
+    },
+    "condiciones_trabajo": {
+      "estado": "valor",
+      "valor": "Equipo detenido, sala ventilada y acceso coordinado."
+    }
+  },
+  "cierre": {
+    "conclusiones": {
+      "estado": "valor",
+      "valor": "Operativo con observaciones. Revisar mediciones fuera del criterio de ejemplo."
+    },
+    "recomendaciones": {
+      "estado": "valor",
+      "valor": "Programar revisión en la próxima parada."
+    },
+    "estado_final": {
+      "estado": "valor",
+      "valor": "Operativo con observaciones"
+    }
+  },
+  "actividades": {
+    "seguridad": [
+      {
+        "instanciaId": "e07166b3-8a4e-5635-a4a8-fe8b674a39d3",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "permiso_trabajo": {
+            "estado": "valor",
+            "valor": "PT-184"
+          },
+          "bloqueo_aplicado": {
+            "estado": "valor",
+            "valor": true
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      }
+    ],
+    "inspeccion_inicial": [
+      {
+        "instanciaId": "83b22813-6240-5972-ab6c-bfdaf8b7de2b",
+        "orden": 0,
+        "estado": "no_realizada",
+        "campos": {
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        },
+        "motivo": "Acceso pendiente de autorización del responsable de planta."
+      }
+    ],
+    "tarea": [
+      {
+        "instanciaId": "2733933a-ac47-5da7-985d-2bf094a17bbb",
+        "orden": 0,
+        "estado": "realizada",
+        "campos": {
+          "descripcion": {
+            "estado": "valor",
+            "valor": "Conexiones auxiliares 1"
+          },
+          "resultado": {
+            "estado": "valor",
+            "valor": "Conforme"
+          },
+          "medicion": {
+            "estado": "valor",
+            "valor": 24.2
+          },
+          "unidad_medicion": {
+            "estado": "valor",
+            "valor": "V"
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": ["placa-caracteristicas"]
+          }
+        }
+      },
+      {
+        "instanciaId": "cc18c4c4-fe51-5d31-875f-e1feed0f60e7",
+        "orden": 1,
+        "estado": "realizada",
+        "campos": {
+          "descripcion": {
+            "estado": "valor",
+            "valor": "Conexiones auxiliares 2"
+          },
+          "resultado": {
+            "estado": "valor",
+            "valor": "Conforme"
+          },
+          "medicion": {
+            "estado": "valor",
+            "valor": 0
+          },
+          "unidad_medicion": {
+            "estado": "valor",
+            "valor": "V"
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": [
+              "placa-caracteristicas",
+              "lectura-termografica",
+              "bornes-potencia",
+              "motor-industrial"
+            ]
+          }
+        }
+      },
+      {
+        "instanciaId": "bc552013-600e-5191-85dc-e1261acc5d36",
+        "orden": 2,
+        "estado": "realizada",
+        "campos": {
+          "descripcion": {
+            "estado": "valor",
+            "valor": "Conexiones auxiliares 3"
+          },
+          "resultado": {
+            "estado": "valor",
+            "valor": "Conforme"
+          },
+          "medicion": {
+            "estado": "valor",
+            "valor": 23.8
+          },
+          "unidad_medicion": {
+            "estado": "valor",
+            "valor": "V"
+          },
+          "observaciones": {
+            "estado": "valor",
+            "valor": "Conexión y rótulos verificados."
+          },
+          "fotos": {
+            "estado": "valor",
+            "valor": [
+              "placa-caracteristicas",
+              "lectura-termografica",
+              "bornes-potencia",
+              "motor-industrial",
+              "banco-baterias",
+              "paneles-solares"
+            ]
+          }
+        }
+      }
+    ],
+    "prueba_final": [
+      {
+        "instanciaId": "e5563dd3-a8a8-5994-aff1-ebc788bce9f9",
+        "orden": 0,
+        "estado": "no_aplica",
+        "campos": {
+          "fotos": {
+            "estado": "valor",
+            "valor": []
+          }
+        }
+      }
+    ]
+  }
+}

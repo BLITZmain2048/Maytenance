@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maytenance · Maquetas</title>
+  <link rel="icon" href="logo/1-favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="maquetas.css">
+  <script>
+    const opciones = new URLSearchParams(location.search);
+    const paleta = opciones.get('paleta');
+    if (opciones.get('estado') === 'error') document.documentElement.dataset.ejemplo = 'error';
+    document.documentElement.dataset.paleta = ['placa', 'tablero', 'conductor'].includes(paleta) ? paleta : 'tablero';
+    document.documentElement.dataset.vista = opciones.get('vista') === 'movil' ? 'movil' : 'escritorio';
+  </script>
+</head>
+<body>
+  <div class="escritorio">
+    <header class="titulo">
+      <span class="firma"><img class="marca-simbolo" src="logo/1-simbolo.svg" width="24" height="24" alt=""><img class="marca-palabra" src="logo/1-horizontal.svg" alt="Maytenance"></span>
+      <span>Planta central <span class="divisor-titulo">/</span> Camila Rojas · Ingeniería</span>
+    </header>
+    <nav class="menus" aria-label="Menús">
+      <button type="button">Archivo</button>
+      <button type="button">Edición</button>
+      <button type="button">Ver</button>
+      <button type="button">Orden</button>
+      <button type="button">Ayuda</button>
+    </nav>
+    <div class="herramientas" role="toolbar" aria-label="Herramientas de órdenes">
+      <button type="button"><img class="icono" src="iconos/guardar.svg" width="16" height="16" alt="">Guardar</button>
+      <div class="separador"></div>
+      <button type="button"><img class="icono" src="iconos/vista-previa.svg" width="16" height="16" alt="">Vista previa</button>
+      <button type="button"><img class="icono" src="iconos/zoom.svg" width="16" height="16" alt="">100 %</button>
+      <span class="flexible"></span>
+      <button type="button" class="primario"><img class="icono" src="iconos/publicar.svg" width="16" height="16" alt="">Publicar orden</button>
+    </div>
+    <div class="distribucion">
+      <aside class="arbol" aria-label="Explorador">
+        <h2>Explorador</h2>
+        <nav aria-label="Árbol documental">
+          <ul class="raiz">
+            <li><button type="button"><img class="icono" src="iconos/organizacion.svg" width="16" height="16" alt="">Planta central</button></li>
+            <li class="rama">
+              <ul>
+                <li><button type="button"><img class="icono" src="iconos/plantilla.svg" width="16" height="16" alt="">Plantillas</button></li>
+                <li><button type="button"><img class="icono" src="iconos/formulario.svg" width="16" height="16" alt="">Formularios</button></li>
+                <li><button type="button"><img class="icono" src="iconos/vinculo.svg" width="16" height="16" alt="">Vinculación</button></li>
+                <li><button type="button" aria-current="page"><img class="icono" src="iconos/orden.svg" width="16" height="16" alt="">Órdenes</button></li>
+                <li class="subrama"><span class="codigo">OT-127</span> Tableros</li>
+                <li><button type="button"><img class="icono" src="iconos/informe.svg" width="16" height="16" alt="">Informes</button></li>
+                <li><button type="button"><img class="icono" src="iconos/usuario.svg" width="16" height="16" alt="">Usuarios</button></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+        <div class="pie-arbol"><strong>Espacio de ingeniería</strong><span>Documentos y ejecución</span></div>
+      </aside>
+      <main class="centro">
+        <header class="encabezado">
+          <p class="ruta">Trabajo / Órdenes</p>
+          <h1>Órdenes de mantenimiento</h1>
+          <p>Asignaciones y seguimiento de la ejecución en terreno.</p>
+        </header>
+        <div class="hoja">
+          <section aria-labelledby="registro">
+            <div class="cabecera-hoja">
+              <div><h2 id="registro">Registro de órdenes</h2><p>6 órdenes · 4 con trabajo pendiente</p></div>
+              <label class="filtro">Estado <select><option>Todos los estados</option><option>En terreno</option><option>Asignada</option><option>Completada</option><option>Con incidencias</option></select></label>
+            </div>
+            <div class="desplazable" tabindex="0" role="region" aria-label="Tabla de órdenes">
+            <table class="lista" aria-label="Órdenes de Planta central">
+              <thead><tr><th scope="col">Orden</th><th scope="col">Trabajo</th><th scope="col">Responsable</th><th scope="col">Estado</th><th scope="col" class="numero">Emisión</th></tr></thead>
+              <tbody>
+                <tr class="fila-activa"><th scope="row" class="codigo"><a href="#detalle">OT-127</a></th><td>Mantenimiento tableros TG-01/TG-02</td><td>Luis Paredes</td><td><span class="estado advertencia">En terreno</span></td><td class="numero fecha">27 nov 2026</td></tr>
+                <tr><th scope="row" class="codigo">OT-126</th><td>Prueba de protecciones TG-03</td><td>Camila Rojas</td><td><span class="estado neutro">Asignada</span></td><td class="numero fecha">27 nov 2026</td></tr>
+                <tr><th scope="row" class="codigo">OT-125</th><td>Inspección de motor M-204</td><td>Luis Paredes</td><td><span class="estado correcto">Completada</span></td><td class="numero fecha">26 nov 2026</td></tr>
+                <tr><th scope="row" class="codigo">OT-124</th><td>Verificación de alimentador F-04</td><td>Elena Soto</td><td><span class="estado error">Con incidencias</span></td><td class="numero fecha">26 nov 2026</td></tr>
+                <tr><th scope="row" class="codigo">OT-123</th><td>Inspección de banco de condensadores</td><td>Elena Soto</td><td><span class="estado correcto">Completada</span></td><td class="numero fecha">25 nov 2026</td></tr>
+                <tr><th scope="row" class="codigo">OT-122</th><td>Revisión de acometida auxiliar</td><td>Camila Rojas</td><td><span class="estado neutro">Asignada</span></td><td class="numero fecha">25 nov 2026</td></tr>
+              </tbody>
+            </table>
+            </div>
+          </section>
+          <section id="detalle" class="detalle" aria-labelledby="seguimiento">
+            <div class="cabecera-hoja">
+              <div><h2 id="seguimiento">Seguimiento de OT-127</h2><p>Formulario Tableros eléctricos</p></div>
+              <a class="boton" href="?paleta=tablero&amp;vista=movil" data-movil><img class="icono" src="iconos/vista-previa.svg" width="16" height="16" alt="">Vista del técnico</a>
+            </div>
+            <table aria-label="Actividades de OT-127">
+              <thead><tr><th scope="col">Actividad</th><th scope="col">Equipo</th><th scope="col">Estado</th><th scope="col" class="numero">Evidencias</th></tr></thead>
+              <tbody>
+                <tr><td>Inspección visual</td><td class="codigo">TG-01</td><td><span class="estado correcto">Realizada</span></td><td class="numero">0</td></tr>
+                <tr><td>Termografía · circuito C-1</td><td class="codigo">TG-01</td><td><span class="estado correcto">Realizada</span></td><td class="numero">4</td></tr>
+                <tr><td>Limpieza</td><td class="codigo">TG-01</td><td><span class="estado advertencia">No realizada</span></td><td class="numero">0</td></tr>
+              </tbody>
+            </table>
+          </section>
+        </div>
+      </main>
+      <aside class="propiedades" aria-labelledby="propiedades">
+        <h2 id="propiedades">Propiedades</h2>
+        <div class="cuerpo-prop">
+          <div class="ficha"><span class="codigo">OT-127</span><span class="estado advertencia">En terreno</span></div>
+          <h3>Mantenimiento tableros TG-01/TG-02</h3>
+          <dl>
+            <dt>Técnico asignado</dt><dd>Luis Paredes</dd>
+            <dt>Ubicación</dt><dd>Planta central</dd>
+            <dt>Duración prevista</dt><dd>120 min</dd>
+            <dt>Formulario</dt><dd>Tableros eléctricos</dd>
+          </dl>
+          <section class="informe">
+            <h3>Informe de la orden</h3>
+            <p>El informe estará disponible cuando el técnico entregue la orden.</p>
+            <a href="#detalle">Consultar seguimiento</a>
+          </section>
+          <div class="prop-acciones"><button type="button" class="peligro">Anular orden</button></div>
+        </div>
+      </aside>
+    </div>
+    <footer class="barra-estado"><span><img class="icono" src="iconos/sincronizar.svg" width="16" height="16" alt="">Sincronizado</span><span>6 órdenes visibles</span><span class="flexible"></span><span>Maqueta · Datos de demostración</span></footer>
+  </div>
+  <div class="movil">
+    <header class="titulo"><span class="firma"><img class="marca-simbolo" src="logo/1-simbolo.svg" width="24" height="24" alt=""><img class="marca-palabra" src="logo/1-horizontal.svg" alt="Maytenance"></span><span><img class="icono" src="iconos/usuario.svg" width="16" height="16" alt="">Luis Paredes</span></header>
+    <main class="actividad">
+      <div class="aviso-error" role="status">
+        <strong>No se pudo sincronizar.</strong>
+        <p>La actividad quedó guardada en este equipo. Comprueba la conexión y vuelve a intentarlo.</p>
+        <a class="boton" href="?paleta=tablero&amp;vista=movil" data-reintento>Reintentar</a>
+      </div>
+      <div class="orden-movil">
+        <div class="ficha"><span class="codigo">OT-127</span><span class="estado advertencia">En terreno</span></div>
+        <h2>Tableros TG-01/TG-02</h2>
+        <p>Planta central · Paso 2 de 3</p>
+      </div>
+      <nav class="pasos" aria-label="Pasos de la orden">
+        <button type="button"><img class="icono" src="iconos/orden.svg" width="16" height="16" alt="">Equipo</button>
+        <button type="button" aria-current="step"><img class="icono" src="iconos/formulario.svg" width="16" height="16" alt="">Actividad</button>
+        <button type="button"><img class="icono" src="iconos/informe.svg" width="16" height="16" alt="">Cierre</button>
+      </nav>
+      <section class="contenido-movil" aria-labelledby="actividad">
+        <header class="cabecera-actividad">
+          <h1 id="actividad">Termografía</h1><p><span class="codigo">TG-01</span> · Inspección en terreno</p>
+        </header>
+        <fieldset>
+          <legend>Estado de la actividad</legend>
+          <div class="segmentos">
+            <label><input type="radio" name="estado" checked><span>Realizada</span></label>
+            <label><input type="radio" name="estado"><span>No realizada</span></label>
+            <label><input type="radio" name="estado"><span>No aplica</span></label>
+          </div>
+        </fieldset>
+        <section class="mediciones" aria-labelledby="mediciones">
+          <h2 id="mediciones">Mediciones</h2>
+          <div class="campos">
+            <label for="med-0">Circuito<span class="campo"><input id="med-0" type="text" value="C-1"></span></label>
+            <label for="med-1">Carga<span class="campo"><input id="med-1" type="text" inputmode="decimal" value="65" aria-describedby="unidad-1"><span id="unidad-1">%</span></span></label>
+            <label for="med-2">Temperatura máxima<span class="campo"><input id="med-2" type="text" inputmode="decimal" value="35,00" aria-describedby="unidad-2"><span id="unidad-2">°C</span></span></label>
+            <label for="med-3">Diferencia térmica<span class="campo"><input id="med-3" type="text" inputmode="decimal" value="5,00" aria-describedby="unidad-3"><span id="unidad-3">°C</span></span></label>
+          </div>
+        </section>
+        <section class="evidencias" aria-labelledby="evidencias">
+          <div class="ficha"><div><h2 id="evidencias">Evidencias</h2><span>4 fotos ilustradas</span></div><button type="button"><img class="icono" src="iconos/foto.svg" width="16" height="16" alt="">Añadir foto</button></div>
+          <div class="fotos">
+            <figure><img src="evidencias/gabinete.svg" alt=""><figcaption>Gabinete TG-01</figcaption></figure>
+            <figure><img src="evidencias/termica.svg" alt=""><figcaption>Lectura térmica</figcaption></figure>
+            <figure><img src="evidencias/bornes.svg" alt=""><figcaption>Bornes del circuito</figcaption></figure>
+            <figure><img src="evidencias/placa.svg" alt=""><figcaption>Placa del tablero</figcaption></figure>
+          </div>
+        </section>
+      </section>
+    </main>
+    <footer class="pie-movil"><p><img class="icono" src="iconos/sincronizar.svg" width="16" height="16" alt="">Guardado en este equipo</p><div><button type="button">Anterior</button><button type="button" class="primario"><img class="icono" src="iconos/guardar.svg" width="16" height="16" alt="">Guardar actividad</button></div></footer>
+  </div>
+  <script>
+    for (const enlace of document.querySelectorAll('[data-movil], [data-reintento]')) enlace.href = `?paleta=${document.documentElement.dataset.paleta}&vista=movil`;
+  </script>
+</body>
+</html>

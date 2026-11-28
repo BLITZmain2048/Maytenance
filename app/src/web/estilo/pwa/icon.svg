@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" role="img">
+  <title>Maytenance · Troquel a 16 px</title>
+  <rect width="16" height="16" rx="2" fill="#23548a"/>
+  <path fill="#ffffff" fill-rule="evenodd" d="M1 6 5 1h6l4 5v8H1Zm6-3v2h2V3ZM3.5 12h2V9.5L8 12l2.5-2.5V12h2V7h-2.4L8 9.1 5.9 7H3.5Z"/>
+</svg>

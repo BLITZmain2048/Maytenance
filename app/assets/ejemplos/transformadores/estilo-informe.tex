@@ -1,0 +1,10 @@
+\usepackage[a4paper,margin=18mm,headheight=16pt]{geometry}
+\usepackage{array,booktabs,fancyhdr,tabularx,needspace}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\orden{empresa_nombre}}\fancyhead[R]{\orden{ot_codigo}}
+% El anexo termina en la última página del informe.
+\AtEndDocument{\label{LastPage}}
+\fancyfoot[L]{\small Generado con Maytenance}
+\fancyfoot[R]{\thepage\ de \pageref{LastPage}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.2}

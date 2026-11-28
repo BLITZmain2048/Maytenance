@@ -1,0 +1,127 @@
+{
+  "screens": [
+    {
+      "route": "acceso",
+      "kind": "escritorio",
+      "title": "Acceso al espacio de trabajo",
+      "width": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "external": []
+    },
+    {
+      "route": "acceso",
+      "kind": "movil",
+      "title": "Acceso al espacio de trabajo",
+      "width": 390,
+      "scroll": 390,
+      "overflow": [],
+      "external": []
+    },
+    {
+      "route": "plantilla",
+      "kind": "escritorio",
+      "title": "Informe de inspección de motor — v3",
+      "width": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "external": []
+    },
+    {
+      "route": "plantilla",
+      "kind": "movil",
+      "title": "Informe de inspección de motor — v3",
+      "width": 390,
+      "scroll": 390,
+      "overflow": [],
+      "external": []
+    },
+    {
+      "route": "constructor",
+      "kind": "escritorio",
+      "title": "Inspección de motor — v3",
+      "width": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "external": []
+    },
+    {
+      "route": "constructor",
+      "kind": "movil",
+      "title": "Inspección de motor — v3",
+      "width": 390,
+      "scroll": 390,
+      "overflow": [],
+      "external": []
+    },
+    {
+      "route": "movil",
+      "kind": "escritorio",
+      "title": "OT-125 · Inspección de motor M-204",
+      "width": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "external": []
+    },
+    {
+      "route": "movil",
+      "kind": "movil",
+      "title": "OT-125 · Inspección de motor M-204",
+      "width": 390,
+      "scroll": 390,
+      "overflow": [],
+      "external": []
+    },
+    {
+      "route": "revision",
+      "kind": "escritorio",
+      "title": "Revisión del informe · OT-125",
+      "width": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "external": []
+    },
+    {
+      "route": "revision",
+      "kind": "movil",
+      "title": "Revisión del informe · OT-125",
+      "width": 390,
+      "scroll": 390,
+      "overflow": [],
+      "external": []
+    },
+    {
+      "route": "plantilla-latex",
+      "kind": "escritorio",
+      "title": "Informe de inspección de motor — v3",
+      "width": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "external": []
+    },
+    {
+      "route": "plantilla-latex",
+      "kind": "movil",
+      "title": "Informe de inspección de motor — v3",
+      "width": 390,
+      "scroll": 390,
+      "overflow": [],
+      "external": []
+    },
+    {
+      "route": "plantilla",
+      "kind": "tablet",
+      "title": "Informe de inspección de motor — v3",
+      "width": 834,
+      "scroll": 834,
+      "overflow": [],
+      "external": []
+    }
+  ],
+  "keyboard": {
+    "element": "Saltar al contenido",
+    "visible": true,
+    "outline": "3px"
+  },
+  "interactions": "Mostrar contraseña, LaTeX, repetir foto y entrega simulada: OK"
+}

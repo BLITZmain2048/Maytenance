@@ -1,0 +1,164 @@
+[
+  [
+    "acceso_escritorio",
+    {
+      "viewport": 1440,
+      "width": 1440,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "plantilla_escritorio",
+    {
+      "viewport": 1440,
+      "width": 1440,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "constructor_escritorio",
+    {
+      "viewport": 1440,
+      "width": 1440,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "movil_escritorio",
+    {
+      "viewport": 1440,
+      "width": 1440,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "revision_escritorio",
+    {
+      "viewport": 1440,
+      "width": 1440,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "plantilla_latex_escritorio",
+    {
+      "viewport": 1440,
+      "width": 1440,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "movil_paso3_escritorio",
+    {
+      "viewport": 1440,
+      "width": 1440,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "movil_fotos_escritorio",
+    {
+      "viewport": 1440,
+      "width": 1440,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "acceso_movil",
+    {
+      "viewport": 390,
+      "width": 390,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "plantilla_movil",
+    {
+      "viewport": 390,
+      "width": 390,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "constructor_movil",
+    {
+      "viewport": 390,
+      "width": 390,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "movil_movil",
+    {
+      "viewport": 390,
+      "width": 390,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "revision_movil",
+    {
+      "viewport": 390,
+      "width": 390,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "plantilla_latex_movil",
+    {
+      "viewport": 390,
+      "width": 390,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "movil_paso3_movil",
+    {
+      "viewport": 390,
+      "width": 390,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "movil_fotos_movil",
+    {
+      "viewport": 390,
+      "width": 390,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "plantilla_tablet",
+    {
+      "viewport": 834,
+      "width": 834,
+      "overflow": [],
+      "resources": []
+    }
+  ],
+  [
+    "focus",
+    {
+      "tag": "A",
+      "text": "Saltar al contenido",
+      "outline": "solid",
+      "width": "3px"
+    }
+  ]
+]
